@@ -14,7 +14,7 @@ The Assign Helper app has a simple and interactive design that allows anyone fro
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
-    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/General%20view.png"/>
+    <img src=""/>
 </span>
 
 ## How to access
