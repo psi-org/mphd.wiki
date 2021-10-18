@@ -77,3 +77,8 @@ This feature allows you search and add an organisation units based on a written 
     <!-- Your image -->
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Search%20OU%20T3.png"/>
 </span>
+
+If you see all the Organisation Units marked on red (As if this is an error), rest assure, this is working as intended since we have not assigned any of the Organisation Unit to any Data Set yet. 
+
+### Add/Edit OU (Organisation Unit)
+
