@@ -1,6 +1,9 @@
 # Content
 
-
+* [Introduction](#program-indicators)
+* [Dashboards](#dashboards)
+    * [RDQA - Health Area Scores](#rdqa---health-area-scores)
+    * [Health Area Data Verification Score by indicator](#health-area-data-verification-score-by-indicator)
 
 # Introduction
 
@@ -8,16 +11,16 @@ When working with Data Sets within DHIS2 it is pretty common to find yourself in
 
 The Assign Helper allows users to assign multiple organisation units to multiple organisation group sets and data sets in only a matter of clicks, allowing users to reduce overall handle time when dealing with this repetitive task. 
 
-## Overview
+# Overview
 
 The Assign Helper app has a simple and interactive design that allows anyone from basic to advance DHIS2 knowledge to use it. The following screenshot shows the main page of such app:
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
-    <img src=""/>
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/GView.png"/>
 </span>
 
-## How to access
+# How to access
 
 To access this app, as soon as your organization decides to implement it, you can simply look into your available App and search for it, as show in the following screenshot.
 
@@ -26,4 +29,14 @@ To access this app, as soon as your organization decides to implement it, you ca
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/App%20Search.png"/>
 </span>
 
+As soon as you click on it, you will be redirected to the page show in the first section of this user guide. 
+
+# How to use
+
+## Organisation Unit Filter
+
+The first feature that you, as an user has access to, is the Organisation Unit Filter, which allows to search for the highest Organisation Unit available within your server. 
+
+|Before moving forward with this application usage, please consider that this is currently hard coded for MPHD Data sets and a certain number of Organisation Unit Group Sets, eventually, this app will be released to allow different (even when not hard coded) Data Sets and Organisation Units Group Sets.|
+|-------|
 
