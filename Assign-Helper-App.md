@@ -1,9 +1,13 @@
 # Content
 
-* [Introduction](#program-indicators)
-* [Dashboards](#dashboards)
-    * [RDQA - Health Area Scores](#rdqa---health-area-scores)
-    * [Health Area Data Verification Score by indicator](#health-area-data-verification-score-by-indicator)
+* [Introduction](#introduction)
+* [Overview](#overview)
+* [How to access](#how-to-access)
+* [How to use](#how-to-use)
+    * [Organisation Unit Filter](#organisation-unit-filter)
+         * [Search OU (Organisation Unit)](#search-ou-organisation-unit)
+         * [Add/Edit OU (Organisation Unit)](#addedit-ou-organisation-unit)
+    * [Data Set View](#organisation-unit-filter)
 
 # Introduction
 
@@ -81,4 +85,15 @@ This feature allows you search and add an organisation units based on a written 
 If you see all the Organisation Units marked on red (As if this is an error), rest assure, this is working as intended since we have not assigned any of the Organisation Unit to any Data Set yet. 
 
 ### Add/Edit OU (Organisation Unit)
+
+The second function that allows to add or remove an organisation unit from the list is the Add/Edit OU function. It is worth to mention that both functions are capable of performing the same actions, the Add/Edit OU does not allow to search Organisation Units with a written search, but rather, shows all available Organisation Units in a cascade form as shown in the following screenshot:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Add-Edit%20T1.png"/>
+</span>
+
+As you can see the previously selected Organisation Units are already checked. To add an Organisation Unit, simply click on the checkbox next to the target Organisation Unit. To remove an Organisation Unit, simply unchecked an existing checkbox to do the job. 
+
+## Data Set View
 
