@@ -17,6 +17,13 @@ The Assign Helper app has a simple and interactive design that allows anyone fro
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/General%20view.png"/>
 </span>
 
+## How to access
 
+To access this app, as soon as your organization decides to implement it, you can simply look into your available App and search for it, as show in the following screenshot.
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/App%20Search.png"/>
+</span>
 
 
