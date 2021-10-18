@@ -12,8 +12,10 @@ The Assign Helper allows users to assign multiple organisation units to multiple
 
 The Assign Helper app has a simple and interactive design that allows anyone from basic to advance DHIS2 knowledge to use it. The following screenshot shows the main page of such app:
 
-#### SCREENSHOT HERE
-
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/General%20view.png"/>
+</span>
 
 
 
