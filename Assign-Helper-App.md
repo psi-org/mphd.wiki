@@ -59,9 +59,21 @@ This feature allows you search and add an organisation units based on a written 
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
-    <img src=""/>
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Search%20OU%20T1.png"/>
 </span>
 
-2. Write the organisation unit (or part of) you are looking forward to add. In this particular case, we will write **AH_Test_Facility 1**.
+2. Write the organisation unit (or part of) you are looking forward to add. In this particular case, we will write **AH_Test_Facility 1**, **AH_Test_Facility 2** and **AH_Test_Facility 3**.
 3. As soon as the list shows results, please click on the objective organisation unit to add it to the list. 
-4. If everything was done correctly, you should be seeing the following:
+4. Once an Organisation unit is added to the list, please click on the checkbox to ensure that the Organisation Unit is added to the main page of the Assign Helper App. The green square shows the search box (With text and the list of results) and the red square shows an Organsation Unit selected (Checkbox checked). 
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Search%20OU%20T2.png"/>
+</span>
+
+4. If everything was done correctly, as soon as you leave the Organisation Unit panel you will see:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Search%20OU%20T3.png"/>
+</span>
