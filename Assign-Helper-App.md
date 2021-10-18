@@ -35,8 +35,16 @@ As soon as you click on it, you will be redirected to the page show in the first
 
 ## Organisation Unit Filter
 
-The first feature that you, as an user has access to, is the Organisation Unit Filter, which allows to search for the highest Organisation Unit available within your server. 
+The first feature that you, as an user has access to, is the Organisation Unit Filter, which allows to search for the highest Organisation Unit available within your server (Country Level available within your server). 
 
-|Before moving forward with this application usage, please consider that this is currently hard coded for MPHD Data sets and a certain number of Organisation Unit Group Sets, eventually, this app will be released to allow different (even when not hard coded) Data Sets and Organisation Units Group Sets.|
+|Before moving forward with this application usage, please consider that this is currently hard coded for MPHD Facility Data sets and a certain number of Organisation Unit Group Sets, eventually, this app will be released to allow different (even when not hard coded) Data Sets and Organisation Units Group Sets|
 |-------|
 
+To check this function, please click on the drop pointing arrow to show all available organisation units within your server at a country level. 
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Organization%20Unit%20Filter%20X1.png"/>
+</span>
+
+For the sake of this demonstration and the ones to come, we will be utilizing AH_Test_Country as the organisation unit (country level), 
