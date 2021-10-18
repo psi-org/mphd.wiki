@@ -47,4 +47,21 @@ To check this function, please click on the drop pointing arrow to show all avai
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Organization%20Unit%20Filter%20X1.png"/>
 </span>
 
-For the sake of this demonstration and the ones to come, we will be utilizing AH_Test_Country as the organisation unit (country level), 
+For the sake of this demonstration and the ones to come, we will be utilizing AH_Test_Country as the organisation unit (country level), and the Facility organisation units available within. As a friendly reminder, while the current data sets are intended for facilities (lowest level available within the selected country), it is still possible to link District and Region organisation units to the facility data sets. 
+
+As soon as you have selected your preferred high level Organisation Unit, you now are able to start adding your objective Organisation Units to add them to your objective Data Set. There are currently two ways of doing so, either by the Search OU function or the Add/Edit OU function. 
+
+### Search OU (Organisation Unit)
+
+This feature allows you search and add an organisation units based on a written search. To do so, follow the next steps:
+
+1. Click on "Search OU".
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src=""/>
+</span>
+
+2. Write the organisation unit (or part of) you are looking forward to add. In this particular case, we will write **AH_Test_Facility 1**.
+3. As soon as the list shows results, please click on the objective organisation unit to add it to the list. 
+4. If everything was done correctly, you should be seeing the following:
