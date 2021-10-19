@@ -12,7 +12,7 @@
 
 # Introduction
 
-The _Assign Helper app_ allows users to assign Organisation Units (OUs) to specific Organisation Unit Groups (OUGs) and data sets (DSs)from a single UI, ensuring that a given set of OUs are all correctly assigned to a set of Datasets for data capture, as well as OUGs for analytical purposes. The app considerably reduces the numbers of steps that are required in doing the process using the standard DHIS2 Maintenance apps, as well as it clearly shows assignment gaps (missing OUGs or DS assignments).
+The _Assign Helper app_ allows users to assign Organisation Units (OUs) to specific Organisation Unit Groups (OUGs) and Data Sets (DSs) from a single UI, ensuring that a given set of OUs are all correctly assigned to the required data capture Datasets, as well as OUGs for analytical purposes. The app considerably reduces the numbers of steps that are required for completing this process if you were to use the standard DHIS2 Maintenance apps, as well as it clearly shows assignment gaps (missing OUGs or DS assignments).
 
 As of October 2021, the app hard codes the 5 MPHD Org Unit Group Sets, as well as the 2 datasets used at Facility Level. In the future, PSI plans to make the app generic so it can be used for MPHD District level configuration, as well as for other projects.
 
