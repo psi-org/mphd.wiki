@@ -7,8 +7,8 @@
     * [Organisation Unit Filter](#organisation-unit-filter)
          * [Search OU (Organisation Unit)](#search-ou-organisation-unit)
          * [Add/Edit OU (Organisation Unit)](#addedit-ou-organisation-unit)
-    * [Data Set View](#organisation-unit-filter)
-    * [Data Set View](#organisation-unit-filter)
+    * [Data Set View](#data-set-view)
+    * [Organisation Unit View](#organisation-unit-view)
 
 # Introduction
 
@@ -25,6 +25,8 @@ The Assign Helper app has a simple and interactive design that allows anyone fro
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/GView.png"/>
 </span>
 
+[Back to the top](#content)
+
 # How to access
 
 To access this app, as soon as your organization decides to implement it, you can simply look into your available App and search for it, as show in the following screenshot.
@@ -35,6 +37,8 @@ To access this app, as soon as your organization decides to implement it, you ca
 </span>
 
 As soon as you click on it, you will be redirected to the page show in the first section of this user guide. 
+
+[Back to the top](#content)
 
 # How to use
 
@@ -55,6 +59,8 @@ To check this function, please click on the drop pointing arrow to show all avai
 For the sake of this demonstration and the ones to come, we will be utilizing AH_Test_Country as the organisation unit (country level), and the Facility organisation units available within. As a friendly reminder, while the current data sets are intended for facilities (lowest level available within the selected country), it is still possible to link District and Region organisation units to the facility data sets. 
 
 As soon as you have selected your preferred high level Organisation Unit, you now are able to start adding your objective Organisation Units to add them to your objective Data Set. There are currently two ways of doing so, either by the Search OU function or the Add/Edit OU function. 
+
+[Back to the top](#content)
 
 ### Search OU (Organisation Unit)
 
@@ -85,6 +91,8 @@ This feature allows you search and add an organisation units based on a written 
 
 If you see all the Organisation Units marked on red (As if this is an error), rest assure, this is working as intended since we have not assigned any of the Organisation Unit to any Data Set yet. 
 
+[Back to the top](#content)
+
 ### Add/Edit OU (Organisation Unit)
 
 The second function that allows to add or remove an organisation unit from the list is the Add/Edit OU function. It is worth to mention that both functions are capable of performing the same actions, the Add/Edit OU does not allow to search Organisation Units with a written search, but rather, shows all available Organisation Units in a cascade form as shown in the following screenshot:
@@ -95,6 +103,8 @@ The second function that allows to add or remove an organisation unit from the l
 </span>
 
 As you can see the previously selected Organisation Units are already checked. To add an Organisation Unit, simply click on the checkbox next to the target Organisation Unit. To remove an Organisation Unit, simply unchecked an existing checkbox to do the job. 
+
+[Back to the top](#content)
 
 ## Data Set View
 
@@ -113,6 +123,8 @@ I can simply, leave the checkboxes like this:
 
 This arrangement will automatically set each Organisation Unit to the Data Set described previously. If you wish to remove such link, you can simply uncheck any of them to do so, or simply click on the trashcan icon in the right side of the screen. As a friendly reminder, using the trash can elimites all existing links, as for example, If we were to click on the trash can icon for **AH_Test_Facility 3** we will terminate the link between this Organisation Unit to both Data Sets. 
 
+[Back to the top](#content)
+
 ## Organisation Unit View
 
 This is the last section of the Assign Helper App where you can assign your objective Organisation Unit to an Organisation Group Set, to go to this section simply click on "Organisation Unit View" to look at all available Organisation Group Sets. As with the Data Sets, this is also predefined and cannot be change yet. 
@@ -124,4 +136,13 @@ To assign an Organisation Unit you can simply click on the boxes and look for th
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Organisation%20Unit%20View.png"/>
 </span>
 
+If for any particular reason, you have mistakenly added an Organisation Unit to the wrong Group, you can simply click on objective box and change it as it appears in the following screenshot: 
 
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Organisation%20Unit%20View%20X1.png"/>
+</span>
+
+To remove an Organisation Unit from an Unit Group, you can simply select **[None]**. To remove the Organisation Unit from all Organisation Groups, you can click on the trash can icon, however, keep in mind that doing so will also remove all existing Data Set links to the removed Organisation Unit. 
+
+[Back to the top](#content)
