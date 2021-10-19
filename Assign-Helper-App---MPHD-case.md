@@ -12,13 +12,13 @@
 
 # Introduction
 
-When working with Data Sets within DHIS2 it is pretty common to find yourself in a situation in which, you either have an enormous amount of Data Sets or Organisation Units that must be linked to a particular Group or Group Set. Either way, in the long run, a lot of time is invest assigning Data Sets to a set of Organisation Units. To reduce such workload the Assign Helper App was created. 
+The _Assign Helper app_ allows users to assign Organisation Units (OUs) to specific Organisation Unit Groups (OUGs) and data sets (DSs)from a single UI, ensuring that a given set of OUs are all correctly assigned to a set of Datasets for data capture, as well as OUGs for analytical purposes. The app considerably reduces the numbers of steps that are required in doing the process using the standard DHIS2 Maintenance apps, as well as it clearly shows assignment gaps (missing OUGs or DS assignments).
 
-The Assign Helper allows users to assign multiple organisation units to multiple organisation group sets and data sets in only a matter of clicks, allowing users to reduce overall handle time when dealing with this repetitive task. 
+As of October 2021, the app hard codes the 5 MPHD Org Unit Group Sets, as well as the 2 datasets used at Facility Level. In the future, PSI plans to make the app generic so it can be used for MPHD District level configuration, as well as for other projects.
 
 # Overview
 
-The Assign Helper app has a simple and interactive design that allows anyone from basic to advance DHIS2 knowledge to use it. The following screenshot shows the main page of such app when used:
+The Assign Helper app has two tabs that shows the current DS and OUG active assignments, as well as missing values highlighted in red. The following screenshot shows the main page of such app when used:
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
@@ -44,21 +44,21 @@ As soon as you click on it, you will be redirected to the page show in the first
 
 ## Organisation Unit Filter
 
-The first feature that you, as an user has access to, is the Organisation Unit Filter, which allows to search for the highest Organisation Unit available within your server (Country Level available within your server). 
+The Organisation Unit Filter allows to select the Country (Level 3) that you want to work with. 
 
-|Before moving forward with this application usage, please consider that this is currently hard coded for MPHD Facility Data sets and a certain number of Organisation Group Sets, eventually, this app will be released to allow different (even when not hard coded) Data Sets and Organisation Units Group Sets|
+|Before moving forward with this application usage, please consider that this is currently hard coded for MPHD Facility Data sets and a certain number of Organisation Group Sets, eventually, this app will be released to allow different Data Sets and Organisation Units Group Sets|
 |-------|
 
-To check this function, please click on the drop pointing arrow to show all available organisation units within your server at a country level. 
+Click on the drop pointing arrow to show all available organisation units within your server at a country level. You can also type to filter your selection.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Organization%20Unit%20Filter%20X1.png"/>
 </span>
 
-For the sake of this demonstration and the ones to come, we will be utilizing **AH_Test_Country** as the organisation unit (country level), and the Facility organisation units available within. As a friendly reminder, while the current data sets are intended for facilities (lowest level available within the selected country), it is still possible to link District and Region organisation units to the facility data sets. 
+For this manual we will be utilizing **AH_Test_Country** as the organisation unit (country level), and the Facility organisation units available within. As a friendly reminder, while the current data sets are intended for facilities at Level 7, it is possible to link OUs at different levels, like Community Workers at level 8. 
 
-As soon as you have selected your preferred high level Organisation Unit, you are now able to look for the Organisation Units you are intending to work and to add them to the their respective Data Set or Organisation Group. There are currently two ways of doing so, either by the **Search OU** function or the **Add/Edit OU** function. 
+Once you have selected the high level Organisation Unit (country), you are now able to look for the Organisation Units you are intending to work and to add them for assignment to their respective Data Set and Organisation Groups. There are currently two ways of doing so: by the **Search OU** function or the **Add/Edit OU** function. 
 
 [Back to the top](#content)
 
@@ -77,7 +77,7 @@ This feature allows you search and add an organisation units based on a written 
 
 3. As soon as the list shows results, please click on the objective organisation unit to add it to the list. 
 
-4. Once an Organisation unit is added to the list, please click on the checkbox to ensure that the Organisation Unit is added to the main page of the Assign Helper App. The green square shows the search box (With text and the list of results) and the red square shows an Organsation Unit selected (Checkbox checked). 
+4. Once an Organisation unit is added to the list, please click on the checkbox to ensure that the Organisation Unit is added to the main page of the Assign Helper App. The green square shows the search box (With text and the list of results) and the red square shows an Organzation Unit selected (Checkbox checked). 
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
@@ -105,19 +105,19 @@ The second function that allows to add or remove an organisation unit from the l
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Add-Edit%20T1.png"/>
 </span>
 
-As you can see, the previously selected Organisation Units are already checked. To add an Organisation Unit, simply click on the checkbox next to the target Organisation Unit. To remove an Organisation Unit, simply unchecked an existing checkbox to do the job. 
+Previously selected Organisation Units should display as checked. To add an Organisation Unit, simply click on the checkbox next to the target Organisation Unit. To remove an Organisation Unit, simply unchecked an existing checkbox to do the job. 
 
 [Back to the top](#content)
 
 ## Data Set View
 
-The Data Set View allows to add or remove an Organisation Unit from a Data Set in a matter of a few clicks. To do so, you can simply click on the checkboxes to add an Organisation Unit to the Data Set that appear in that row, for example, to assign:
+The Data Set View allows to add or remove an Organisation Unit from a Data Set. To do so, you can simply click on the checkboxes to add an Organisation Unit to the Data Set that appear in that row, for example, to assign:
 
 1. **AH_Test_Facility 1** to MPHD Facility Monthly (custom).
 2. **AH_Test_Facility 2** to MPHD Facility six-Monthly (custom).
 3. **AH_Test_Facility 3** to both Data Sets. 
 
-I can simply, leave the checkboxes like this:
+You can simply, leave the checkboxes like this:
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
@@ -130,7 +130,7 @@ This arrangement will automatically set each Organisation Unit to the Data Set d
 
 ## Organisation Unit View
 
-This is the last section of the Assign Helper App where you can assign your objective Organisation Unit to an Organisation Group Set, to go to this section simply click on "Organisation Unit View" to look at all available Organisation Group Sets. As with the Data Sets, this is also predefined and cannot be change yet. 
+This tab allows you to assign your Organisation Units to an Organisation Group of a Org Group Set. Simply click on "Organisation Unit View" to look at all available Organisation Group Sets. As with the Data Sets, this is also predefined and cannot be change yet.
 
 To assign an Organisation Unit you can simply click on the boxes and look for the available Groups, as soon as you have selected one of them, the assigning occurs automatically as shown in the following screenshot:
 
@@ -146,6 +146,6 @@ If for any particular reason, you have mistakenly added an Organisation Unit to 
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Organisation%20Unit%20View%20X1.png"/>
 </span>
 
-To remove an Organisation Unit from an Unit Group, you can simply select **[None]**. To remove the Organisation Unit from all Organisation Groups, you can click on the trash can icon, however, keep in mind that doing so will also remove all existing Data Set linked to the removed Organisation Unit. 
+To remove an Organisation Unit from an Org Unit Group, you can simply select **[None]**. To remove the Organisation Unit from all Organisation Groups, you can click on the trash can icon, however, keep in mind that doing so will also remove all existing Data Set linked to the removed Organisation Unit. 
 
 [Back to the top](#content)
