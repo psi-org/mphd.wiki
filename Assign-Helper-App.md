@@ -8,6 +8,7 @@
          * [Search OU (Organisation Unit)](#search-ou-organisation-unit)
          * [Add/Edit OU (Organisation Unit)](#addedit-ou-organisation-unit)
     * [Data Set View](#organisation-unit-filter)
+    * [Data Set View](#organisation-unit-filter)
 
 # Introduction
 
@@ -96,4 +97,21 @@ The second function that allows to add or remove an organisation unit from the l
 As you can see the previously selected Organisation Units are already checked. To add an Organisation Unit, simply click on the checkbox next to the target Organisation Unit. To remove an Organisation Unit, simply unchecked an existing checkbox to do the job. 
 
 ## Data Set View
+
+The Data Set View allows to add or remove an Organisation Unit from a Data Set in a matter of just a few clicks. To do so, you can simply click on the checkboxes to add an Organisation Unit to the Data Set that appear in that row, for example, to assign:
+
+1. **AH_Test_Facility 1** to MPHD Facility Monthly (custom).
+2. **AH_Test_Facility 2** to MPHD Facility six-Monthly (custom).
+3. **AH_Test_Facility 3** to both Data Sets. 
+
+I can simply, leave the checkboxes like this:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Data%20Set%20View.png"/>
+</span>
+
+This arrangement will automatically set each Organisation Unit to the Data Set described previously. If you wish to remove such link, you can simply uncheck any of them to do so, or simply click on the trashcan icon in the right side of the screen, friendly reminder, using the trash can elimites all existing links, as for example, If we were to click on the trash can icon for **AH_Test_Facility 3** we will terminate the link between this Organisation Unit to both Data Sets. 
+
+## Organisation Unit View
 
