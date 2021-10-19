@@ -42,7 +42,7 @@ As soon as you click on it, you will be redirected to the page show in the first
 
 The first feature that you, as an user has access to, is the Organisation Unit Filter, which allows to search for the highest Organisation Unit available within your server (Country Level available within your server). 
 
-|Before moving forward with this application usage, please consider that this is currently hard coded for MPHD Facility Data sets and a certain number of Organisation Unit Group Sets, eventually, this app will be released to allow different (even when not hard coded) Data Sets and Organisation Units Group Sets|
+|Before moving forward with this application usage, please consider that this is currently hard coded for MPHD Facility Data sets and a certain number of Organisation Group Sets, eventually, this app will be released to allow different (even when not hard coded) Data Sets and Organisation Units Group Sets|
 |-------|
 
 To check this function, please click on the drop pointing arrow to show all available organisation units within your server at a country level. 
@@ -111,7 +111,17 @@ I can simply, leave the checkboxes like this:
     <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Data%20Set%20View.png"/>
 </span>
 
-This arrangement will automatically set each Organisation Unit to the Data Set described previously. If you wish to remove such link, you can simply uncheck any of them to do so, or simply click on the trashcan icon in the right side of the screen, friendly reminder, using the trash can elimites all existing links, as for example, If we were to click on the trash can icon for **AH_Test_Facility 3** we will terminate the link between this Organisation Unit to both Data Sets. 
+This arrangement will automatically set each Organisation Unit to the Data Set described previously. If you wish to remove such link, you can simply uncheck any of them to do so, or simply click on the trashcan icon in the right side of the screen. As a friendly reminder, using the trash can elimites all existing links, as for example, If we were to click on the trash can icon for **AH_Test_Facility 3** we will terminate the link between this Organisation Unit to both Data Sets. 
 
 ## Organisation Unit View
+
+This is the last section of the Assign Helper App where you can assign your objective Organisation Unit to an Organisation Group Set, to go to this section simply click on "Organisation Unit View" to look at all available Organisation Group Sets. As with the Data Sets, this is also predefined and cannot be change yet. 
+
+To assign an Organisation Unit you can simply click on the boxes and look for the available Groups, as soon as you have selected one of them, the assigning occurs automatically as shown in the following screenshot:
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Assign%20Helper%20Images/Organisation%20Unit%20View.png"/>
+</span>
+
 
