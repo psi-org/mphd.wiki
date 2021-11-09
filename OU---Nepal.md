@@ -6,6 +6,6 @@ Last updated: 11/09/2021
 |-------|-------|-------|-------|-------|
 |Oct 28/2021|Submission of Nepal Facility Template|Juan Flamenco|Oct 28/2021|Reviewed; <br>Reached Nepal back to request changes|
 |Oct 28/2021|Submission of Nepal Facility Template changes|Juan Flamenco|Nov 4/2021|Reviewed; <br>Reached Nepal to request missing OU´s UIDs|
-|Nov 7/2021|Submission of missing OU´s UID|Juan Flamenco/Mario López|Nov 8/2021|Imported all Nepal´s OU within Dev.MPHD server <br> Requested Longitude and Latitude for missing OU|
-|Nov 8/2021|Request User Access to Nepal OU|Juan Flamenco|Nov 9/2021|Provide permissions to user **pthakur** to review OU tree|
+|Nov 7/2021|Submission of missing OU´s UID|Juan Flamenco<br>Mario López|Nov 8/2021|Imported all Nepal´s OU within Dev.MPHD server <br> Requested Longitude and Latitude for missing OU|
+|Nov 8/2021|Request User Access to Nepal OU<br>Submission of missing Latitude and Longitude|Juan Flamenco<br>Mario López|Nov 9/2021|Provide permissions to user **pthakur** to review OU tree<br>Added Longitude and Latitude to remaining OUs<br>Awaiting confirmation of current OU tree|
 
