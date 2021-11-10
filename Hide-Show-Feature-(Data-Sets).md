@@ -57,3 +57,7 @@ For the sake of the example, we left some screenshots here in which T_El Salvado
     <!-- Your image -->
     <img src="https://github.com/psi-org/mphd/blob/main/Hide%20Show%20Feature/Example2.png"/>
 </span>
+
+## Insights
+
+Currently, this feature has not been totally implemented into the production server. While the Data Set with this custom feature has not been added yet, it is still possible to assign an Category Option to a particular Organisation Unit at any level. 
