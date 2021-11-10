@@ -39,10 +39,9 @@ The list should be organised by Tab and DE areas, listing first the tab itself, 
 
 4. Select the Countries you would like this particular tab or field to appear. 
 
---> @JUAN _ replace this image with one showing the 'real' east africa open, with Benin and Burundi selected. Using the test countries is confusing.
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
-    <img src="https://github.com/psi-org/mphd/blob/main/Hide%20Show%20Feature/OUSelection.png"/>
+    <img src="https://github.com/psi-org/mphd/blob/main/Hide%20Show%20Feature/OUSelectionV2.png"/>
 </span>
 
 For those countries that are checking, all descendant Org Unit (district or facilities) will render the relevant Tab/ DE Area. YOU DO NOT need to select individual Organisation Unit at a facility or district level - just at the country level.
@@ -65,4 +64,4 @@ As an example, below an screenshots for which T_El Salvador - **SV_TEST_IPC** ha
 
 ## NOTE
 
-As of Nov 10th 2021, this feature is not deployed to any Data Set. On the mean time Category Option should edited and assigned to all countries that apply, in preparation to the deployment of the updated data sets.
+As of Nov 10th 2021, this feature is not deployed to any Data Set. On the mean time Category Option should be edited and assigned to all countries that apply, in preparation to the deployment of the updated data sets.
