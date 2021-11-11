@@ -1,6 +1,6 @@
 # Introduction
 
-MPHD datasets contain multiple health areas that apply selectively to each countries: each grantee has a selected number of data elements that are relevant to their implementation. These data elements are organised around multiple data sets tabs, which each contain varios DE areas. Both, tabs and DE areas need to be activated for each country (Org Unit Level 3).
+MPHD datasets contain multiple health areas that apply selectively to each countries: each grantee has a selected number of data elements that are relevant to their implementation. These data elements are organised around multiple data sets tabs, which each contain various DE areas. Both, tabs and DE areas need to be activated for each country (Org Unit Level 3).
 
 Each Tab and DE area has been recreated as a category option. They need to be individually edited and 'assigned' to the countries for which they apply.
 
