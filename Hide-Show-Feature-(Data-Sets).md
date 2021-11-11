@@ -6,7 +6,7 @@ Each Tab and DE area has been recreated as a category option. They need to be in
 
 Permissions: you will need to have access to the Maintenance App, and the authority to edit category options.
 
-THIS IS A CENTRALISED ACTIVITY FOR THE MPHD CENTRAL TEAM TO EXECUTE - COUNTRIES WILL NOT HAVE ACCESS TO EDIT THIS CATEGORIES (Controlled by DHIS2 sharing - shared with MPHD Global Admin)
+THIS IS A CENTRALISED ACTIVITY FOR THE MPHD CENTRAL TEAM TO EXECUTE - COUNTRIES WILL NOT HAVE ACCESS TO EDIT THESE CATEGORIES (Controlled by DHIS2 sharing - shared with MPHD Global Admin)
 
 |This feature is currently under deployment, and not all MPHD Data Sets are updated. As soon as updates are available, this Wiki page will be updated|
 |---------|
