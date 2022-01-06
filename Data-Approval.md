@@ -11,4 +11,17 @@ DHIS2 has a feature that allows authorized users to approve data at selected lev
 
 # How to access
 
-To access the data approval workflow specifically designed for 
+To access the data approval workflow you can go to **Apps** - **Data Approval**. 
+
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataApprovalA.png"/>
+</span>
+
+# How to use
+
+To utilize the data approval tool, follow the next steps:
+
+1. Select any of the applicable data set (MPHD Data sets), a country level organisation unit and proceed to select the MPHD Award category that applies. 
+
+
