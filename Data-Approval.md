@@ -24,4 +24,9 @@ To utilize the data approval tool, follow the next steps:
 
 1. Select any of the applicable data set (MPHD Data sets), a country level organisation unit and proceed to select the MPHD Award category that applies. 
 
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataApprovalB.png"/>
+</span>
 
+2. Select "Get data". 
