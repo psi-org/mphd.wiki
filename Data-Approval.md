@@ -29,4 +29,6 @@ To utilize the data approval tool, follow the next steps:
     <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataApprovalB.png"/>
 </span>
 
-2. Select "Get data". 
+2. Select "Get data".
+
+Data Approvals are performed in the same report period as the data form, meaning that for the MPHD Facility Monthly needs to be approved in a monthly period basis while the MPHD Facility Six Monthly needs to be approved in a Six Monthly basis. 
