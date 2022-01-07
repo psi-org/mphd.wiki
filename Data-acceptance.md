@@ -7,7 +7,7 @@
 
 # Introduction
 
-DHIS2 has a feature that allows authorized users to accept data at selected levels in the organisation unit hierarchy. Data is accepted for a given **period**, **organisation unit** and **workflow**. 
+DHIS2 has a feature that allows authorized users to accept data at selected levels in the organisation unit hierarchy. Data is accepted for a given **period**, **organisation unit**, **data set** and **workflow**. 
 
 |As a friendly reminder, accepting data sets that were previously approved by a different user will automatically locked the data set from anymore changes, unless the data approval status is changed to "unaccepted" status|
 |-------| 
@@ -39,14 +39,14 @@ To utilize the data approval tool, follow the next steps:
     <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataAcceptA.png"/>
 </span>
 
-3. Data acceptance can be performed in the lines in which the action "Accept" is available. In this particular case, all other countries appear as "Not yet approved" as oppose to **T_Burundi** which appears as "Accept". Click on the checkbox, next to the item that applies to select it. 
+3. Data acceptance can be performed in the lines in which the action "Accept" is available. In this particular case, all other countries appear as "Not yet approved" as oppose to **T_Burundi** which appears as "Approved". Click on the checkbox, next to the item that applies to select it. 
 
 4. Select "Get data". 
 
 |As a friendly reminder, data acceptance is performed in the same report period as the data entry form, meaning that, data sets such as the MPHD Facility Monthly require the user to accept the data in a monthly basis.|
 |-------| 
 
-5. A data set report will automatically generate based on the previous selection, including new options available based on the user role. 
+5. A data set report will automatically generate based on the previous selection, including the available actions that the user can commit. 
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
