@@ -1,10 +1,8 @@
 # Content
 
 * [Introduction](#introduction)
-* [How to access](#introduction)
-* [How to use](#introduction)
-* [Insights](#introduction)
-
+* [How to access](#how-to-access)
+* [How to use](#how-to-use)
 
 # Introduction
 
