@@ -34,11 +34,12 @@ To utilize the data approval tool, follow the next steps:
 
 2. Select "Get data".
 
-Data Approvals are performed in the same report period as the data form, meaning that for the MPHD Facility Monthly needs to be approved in a monthly period basis while the MPHD Facility Six Monthly needs to be approved in a Six Monthly basis. 
+|Data approvals are performed in the same report period as the data form, meaning that data sets such as the MPHD Facility Monthly must be approve on a monthly basis|
+|-------| 
 
 3. A data set report will automatically generate based on the previous selection, including new options available based on the user role. 
 
-4. To approve the data set and lock it to avoid changes in the future, select "Approve". A warning message will appear asking if you wish to approve the data, if so, please select "Accept".
+4. To approve the data set select "Approve". A warning message will appear asking if you wish to approve the data, if so, please select "Accept". To unapprove the data set, reload the data set during the same reporting period and select "unapprove". 
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
