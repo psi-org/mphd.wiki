@@ -65,11 +65,11 @@ After performing your first data acceptance, please take note of the following:
 
 |**Data set**|**Quarter**|**Reporting period**|
 |-------|-------|-------|
-|MPHD Facility Monthly|Q4|July - Sept|
+|MPHD Facility Monthly|Q3-Q4|April - Sept|
 |MPHD Facility Six Monthly|Q3-Q4|April - Sept|
-|MPHD District Quarterly|Q4|July - Sept|
+|MPHD District Quarterly|Q3-Q4|April - Sept|
 |MPHD District Six-Monthly|Q3-Q4|April - Sept|
-|MPHD Country Quarterly|Q4|July - Sept|
+|MPHD Country Quarterly|Q3-Q4|April - Sept|
 
 Please notice that the MPHD Facility Monthly form requires you to go month by month. 
 
