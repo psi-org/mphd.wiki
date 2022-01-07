@@ -61,6 +61,6 @@ After performing your first data approval, please take note of the following:
 |MPHD District Six-Monthly|Q3-Q4|April - Sept|
 |MPHD Country Quarterly|Q4|July - Sept|
 
-Please notice that the MPHD Facility Monthly form requires you to go month by month. 
+3. Please notice that the MPHD Facility Monthly form requires you to go month by month. 
 
 [Back to the top](#content)
