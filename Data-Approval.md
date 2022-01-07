@@ -1,6 +1,10 @@
 # Content
 
 * [Introduction](#introduction)
+* [How to access](#introduction)
+* [How to use](#introduction)
+* [Insights](#introduction)
+
 
 # Introduction
 
@@ -42,4 +46,4 @@ Data Approvals are performed in the same report period as the data form, meaning
     <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataApprovalC.png"/>
 </span>
 
-As soon as this action is commited, 
+[Back to the top](#content)
