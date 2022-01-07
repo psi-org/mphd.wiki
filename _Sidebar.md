@@ -1,4 +1,4 @@
-# Table of Content
+# Table of content
 
 * [Home](https://github.com/psi-org/mphd/wiki)
 * [Assign Helper App (MPHD implementation)](https://github.com/psi-org/mphd/wiki/Assign-Helper-App--(MPHD-implementation))
