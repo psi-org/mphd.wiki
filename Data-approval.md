@@ -54,7 +54,7 @@ To utilize the data approval app, follow the following steps:
 2. Data approval must be performed for all applicable reporting periods. For example, the reporting periods for the second half of the Fiscal year 2021 include:
 
 |**Data set**|**Reporting period**|
-|-------|-------|-------|
+|-------|-------|
 |MPHD Facility Monthly|April, May, June, July, August and September|
 |MPHD Facility Six Monthly|FY S2 - April - Sept|
 |MPHD District Quarterly|FY Q3 April - June, Q4 July - September|
