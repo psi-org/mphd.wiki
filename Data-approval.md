@@ -53,7 +53,7 @@ To utilize the data approval app, follow the following steps:
 1. The MPHD data approval workflow configuration allows to approve the entire country rather than district by district, or facility by facility. Make sure to select the country that you oversee within the organisation unit tree to approve the data set across all lower organisation units.
 2. Data approval must be performed for all applicable reporting periods. For example, the reporting periods for the second half of the Fiscal year 2021 include:
 
-|**Data set**|**Quarter**|**Reporting period**|
+|**Data set**|**Reporting period**|
 |-------|-------|-------|
 |MPHD Facility Monthly|April, May, June, July, August and September|
 |MPHD Facility Six Monthly|FY S2 - April - Sept|
