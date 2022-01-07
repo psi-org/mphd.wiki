@@ -53,15 +53,15 @@ To utilize the data approval tool, follow the next steps:
 After performing your first data approval, please take note of the following:
 
 1. The current data approval workflow allows you to approval the entire country rather than going district by district, or facility by facility. Simply select the country that you oversee within the organisation unit tree to approve the data set across all organisation units.
-2. Data approval must be performed several times depending on the reporting periods. To help you remember the reporting periods we have included the next summary table:
+2. Data approval must be performed several times depending on the reporting periods. To help you remember the reporting periods during 2021-2022 we have included the next summary table:
 
 |**Data set**|**Quarter**|**Reporting period**|
 |-------|-------|-------|
-|MPHD Facility Monthly|Q3-Q4|April - Sept|
+|MPHD Facility Monthly|Q3-Q4|April, May, June, July, August and September|
 |MPHD Facility Six Monthly|Q3-Q4|April - Sept|
-|MPHD District Quarterly|Q3-Q4|April - Sept|
+|MPHD District Quarterly|Q3-Q4|April - June, July - September|
 |MPHD District Six-Monthly|Q3-Q4|April - Sept|
-|MPHD Country Quarterly|Q3-Q4|April - Sept|
+|MPHD Country Quarterly|Q3-Q4|April - June, July - September|
 
 3. Please notice that the MPHD Facility Monthly form requires you to go month by month. 
 
