@@ -3,12 +3,13 @@
 * [Introduction](#introduction)
 * [How to access](#how-to-access)
 * [How to use](#how-to-use)
+* [Additional information](#additional-information)
 
 # Introduction
 
 DHIS2 has a feature that allows authorized users to accept data at selected levels in the organisation unit hierarchy. Data is accepted for a given **period**, **organisation unit** and **workflow**. 
 
-|As a friendly reminder, accepting data sets that were previously approved by a different user will automatically locked the data set from anymore changes, unless the data approval status is changed to unaccepted|
+|As a friendly reminder, accepting data sets that were previously approved by a different user will automatically locked the data set from anymore changes, unless the data approval status is changed to "unaccepted" status|
 |-------| 
 
 # How to access
@@ -56,4 +57,20 @@ To utilize the data approval tool, follow the next steps:
 
 7. As soon as the action is commited, the data set will be accepted and it will no longer allow changes or data entry unless it is "unaccepted".
 
+# Additional information
 
+After performing your first data acceptance, please take note of the following:
+
+1. Data acceptance must be performed several times depending on the reporting periods. To help you remember the reporting periods we have included the next summary table:
+
+|**Data set**|**Quarter**|**Reporting period**|
+|-------|-------|-------|
+|MPHD Facility Monthly|Q4|July - Sept|
+|MPHD Facility Six Monthly|Q3-Q4|April - Sept|
+|MPHD District Quarterly|Q4|July - Sept|
+|MPHD District Six-Monthly|Q3-Q4|April - Sept|
+|MPHD Country Quarterly|Q4|July - Sept|
+
+Please notice that the MPHD Facility Monthly form requires you to go month by month. 
+
+[Back to the top](#content)
