@@ -7,14 +7,14 @@
 
 # Introduction
 
-DHIS2 has a feature that allows authorized users to approve data at selected levels in the organisation unit hierarchy. Data is approved for a given **period**, **organisation unit** and **workflow**. There are currently 5 data approval workflows created specifically for all MPHD forms. This guide is intended to the first approval to be performed at a country level. 
+DHIS2 allows authorized users to approve data at selected levels in the organisation unit hierarchy. Data is approved for a given **period**, **organisation unit** and **workflow**. For PSI's MPHD approvals are to be conducted at country level, by a designated country officer.
 
-|Please notice that unless the lower levels within the organisation unit hierarchy are approved, higher level acceptance will not be possible, meaning that this process is extremely important before going to the stage of data acceptance|
+|Approval is done by countries, and constitutes the preliminary steps before data can be accepted by the MPHD global team|
 |-------| 
 
 # How to access
 
-To access the data approval workflow you can go to **Apps** - **Data Approval**. 
+To access the data approval app, go to **Apps** - **Data Approval**. 
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
@@ -23,9 +23,9 @@ To access the data approval workflow you can go to **Apps** - **Data Approval**.
 
 # How to use
 
-To utilize the data approval tool, follow the next steps:
+To utilize the data approval app, follow the following steps:
 
-1. Select any of the applicable data set (MPHD Data sets), a reporting period, organisation unit and the MPHD Award item. 
+1. Select the MPHD Data sets that you want to approve, a reporting period, organisation unit (country) and the MPHD Award category (PSI). 
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
@@ -34,35 +34,31 @@ To utilize the data approval tool, follow the next steps:
 
 2. Select "Get data".
 
-|Data approvals are performed in the same report period as the data form, meaning that data sets such as the MPHD Facility Monthly must be approve on a monthly basis|
+|Data approvals are done at the same reporting period as the data form, meaning that data sets such as the MPHD Facility Monthly must be approve on a monthly basis|
 |-------| 
 
-3. A data set report will automatically generate based on the previous selection, including new options available based on the user role. 
+3. A data set report is automatically generated based on your selection, and will show action buttons based on your user role. 
 
-4. To approve the data set select "Approve". A warning message will appear asking if you wish to approve the data, if so, please select "Accept". To unapprove the data set, reload the data set during the same reporting period and select "unapprove". 
+4. To approve the data set select "Approve". A warning message will appear asking if you wish to approve the dat - select "Accept". If already approved, an option to "unapprove" will show. If already accepted, no options will show.
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
     <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataApprovalC.png"/>
 </span>
 
-5. Once these steps are performed, the data set will be ready to be accepted at a higher level. 
+5. Once the dataset is approved, the data set will be ready to be accepted at a higher level. 
 
 # Additional information
 
-After performing your first data approval, please take note of the following:
-
-1. The current data approval workflow allows you to approval the entire country rather than going district by district, or facility by facility. Simply select the country that you oversee within the organisation unit tree to approve the data set across all organisation units.
-2. Data approval must be performed several times depending on the reporting periods. To help you remember the reporting periods during 2021-2022 we have included the next summary table:
+1. The MPHD data approval workflow configuration allows to approve the entire country rather than district by district, or facility by facility. Make sure to select the country that you oversee within the organisation unit tree to approve the data set across all lower organisation units.
+2. Data approval must be performed for all applicable reporting periods. For example, the reporting periods for the second half of the Fiscal year 2021 include:
 
 |**Data set**|**Quarter**|**Reporting period**|
 |-------|-------|-------|
-|MPHD Facility Monthly|Q3-Q4|April, May, June, July, August and September|
-|MPHD Facility Six Monthly|Q3-Q4|April - Sept|
-|MPHD District Quarterly|Q3-Q4|April - June, July - September|
-|MPHD District Six-Monthly|Q3-Q4|April - Sept|
-|MPHD Country Quarterly|Q3-Q4|April - June, July - September|
-
-3. Please notice that the MPHD Facility Monthly form requires you to go month by month. 
+|MPHD Facility Monthly|April, May, June, July, August and September|
+|MPHD Facility Six Monthly|FY S2 - April - Sept|
+|MPHD District Quarterly|FY Q3 April - June, Q4 July - September|
+|MPHD District Six-Monthly|FY S2 April - Sept|
+|MPHD Country Quarterly|Q3 April - June, Q4 July - September|
 
 [Back to the top](#content)
