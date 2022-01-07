@@ -38,13 +38,22 @@ To utilize the data approval tool, follow the next steps:
     <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataAcceptA.png"/>
 </span>
 
-3. Select the item that applies to accept the data set, and then select "Done". 
+3. Data acceptance can be performed in the lines in which the action "Accept" is available. In this particular case, all other countries appear as "Not yet approved" as oppose to **T_Burundi** which appears as "Accept". Click on the checkbox, next to the item that applies to select it. 
 
 4. Select "Get data". 
 
 |As a friendly reminder, data acceptance is performed in the same report period as the data entry form, meaning that, data sets such as the MPHD Facility Monthly require the user to accept the data in a monthly basis.|
 |-------| 
 
-3. A data set report will automatically generate based on the previous selection, including new options available based on the user role. 
+5. A data set report will automatically generate based on the previous selection, including new options available based on the user role. 
 
-4. To approve the data set and lock it to avoid changes in the future, select "Approve". A warning message will appear asking if you wish to approve the data, if so, please select "Accept".
+<span style="clear: both;width: 100%;box-sizing: border-box;">
+    <!-- Your image -->
+    <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataAcceptB.png"/>
+</span>
+
+6. To accept the data set and lock it to avoid changes in the future, select "Accept". A warning message will appear asking if you wish to accept the data, if so, please select "Accept".
+
+7. As soon as the action is commited, the data set will be accepted and it will no longer allow changes or data entry unless it is "unaccepted".
+
+
