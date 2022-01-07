@@ -8,7 +8,7 @@
 
 DHIS2 has a feature that allows authorized users to approve data at selected levels in the organisation unit hierarchy. Data is approved for a given **period**, **organisation unit** and **workflow**. There are currently 5 data approval workflows created specifically for all MPHD forms. This guide is intended to the first approval to be performed at a country level. 
 
-|Please notice that approving the data forms using the data approval workflow will not allow you to entry more data or perform any changes, unless the data workflow is un-approved. Also, unless the lower levels within the hierarchy are approved, higher level acceptance will not be possible|
+|Please notice that unless the lower levels within the organisation unit hierarchy are approved, higher level acceptance will not be possible, meaning that this process is extremely important before going to the stage of data acceptance|
 |-------| 
 
 # How to access
@@ -43,5 +43,24 @@ Data Approvals are performed in the same report period as the data form, meaning
     <!-- Your image -->
     <img src="https://github.com/psi-org/mphd/blob/main/Data%20Approval/DataApprovalC.png"/>
 </span>
+
+5. Once these steps are performed, the data set will be ready to be accepted at a higher level. 
+
+# Additional information
+
+After performing your first data approval, please take note of the following:
+
+1. The current data approval workflow allows you to approval the entire country rather than going district by district, or facility by facility. Simply select the country that you oversee within the organisation unit tree to approve the data set across all organisation units.
+2. Data approval must be performed several times depending on the reporting periods. To help you remember the reporting periods we have included the next summary table:
+
+|**Data set**|**Quarter**|**Reporting period**|
+|-------|-------|-------|
+|MPHD Facility Monthly|Q4|July - Sept|
+|MPHD Facility Six Monthly|Q3-Q4|April - Sept|
+|MPHD District Quarterly|Q4|July - Sept|
+|MPHD District Six-Monthly|Q3-Q4|April - Sept|
+|MPHD Country Quarterly|Q4|July - Sept|
+
+Please notice that the MPHD Facility Monthly form requires you to go month by month. 
 
 [Back to the top](#content)
