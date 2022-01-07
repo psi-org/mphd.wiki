@@ -9,7 +9,7 @@
 
 DHIS2 allows authorized users to approve data at selected levels in the organisation unit hierarchy. Data is approved for a given **Data set**, **period** and **organisation unit**. Once data is approved, it cannot longer be edited. For PSI's MPHD approvals are to be conducted at country level, by a designated country officer.
 
-|Approval is done by countries, and constitutes the preliminary steps before data can be accepted by the MPHD global team|
+|Approval is done by countries, and constitutes the preliminary steps before data can be accepted by the MPHD global team. Once data is approved, no further changed to the data are possible|
 |-------| 
 
 # How to access
