@@ -3,6 +3,7 @@
 * [Introduction](#introduction)
 * [How to access](#how-to-access)
 * [How to use](#how-to-use)
+* [Additional information](#additional-information)
 
 # Introduction
 
