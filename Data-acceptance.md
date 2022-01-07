@@ -61,15 +61,15 @@ To utilize the data approval tool, follow the next steps:
 
 After performing your first data acceptance, please take note of the following:
 
-1. Data acceptance must be performed several times depending on the reporting periods. To help you remember the reporting periods we have included the next summary table:
+1. Data acceptance must be performed several times depending on the reporting periods. To help you remember the reporting periods during 2021-2022 we have included the next summary table:
 
 |**Data set**|**Quarter**|**Reporting period**|
 |-------|-------|-------|
-|MPHD Facility Monthly|Q3-Q4|April - Sept|
+|MPHD Facility Monthly|Q3-Q4|April, May, June, July, August and September|
 |MPHD Facility Six Monthly|Q3-Q4|April - Sept|
-|MPHD District Quarterly|Q3-Q4|April - Sept|
+|MPHD District Quarterly|Q3-Q4|April - June, July - September|
 |MPHD District Six-Monthly|Q3-Q4|April - Sept|
-|MPHD Country Quarterly|Q3-Q4|April - Sept|
+|MPHD Country Quarterly|Q3-Q4|April - June, July - September|
 
 Please notice that the MPHD Facility Monthly form requires you to go month by month. 
 
