@@ -148,4 +148,8 @@ If for any particular reason, you have mistakenly added an Organisation Unit to 
 
 To remove an Organisation Unit from an Org Unit Group, you can simply select **[None]**. To remove the Organisation Unit from all Organisation Groups, you can click on the trash can icon, however, keep in mind that doing so will also remove all existing Data Set linked to the removed Organisation Unit. 
 
+## Insights for Organisation Unit Groups
+
+To ensure that all awards are under the same page when it comes to the service delivery provider, the SDP type designation have been standarized. To review the most recent definitions, please review before assigning your organisation unit to the current organisation unit groups: https://docs.google.com/document/d/1xFhnO5S0ZLwemxM_C9CTmYZEC7B7oybf/edit
+
 [Back to the top](#content)
