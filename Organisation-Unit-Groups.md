@@ -8,7 +8,8 @@ These organisation units can also be grouped in organisation unit groups which c
 
 The MPHD project requires its awardees to organize their existing organisation unit hierarchy in a series of organisation group sets, specific to the project. Currently, the organisation units at the lowest level (health facilities) are to be organised in the following:
 
-||||
+|Organisation Unit Group Set|Organisation Unit Group|
+|||
 
 ## How to assign 
 
