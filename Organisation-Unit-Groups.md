@@ -10,11 +10,11 @@ The MPHD project requires its awardees to organize their existing organisation u
 
 |Organisation Unit Group Set|Organisation Unit Group|
 |-------|-------|
-|MPHD - Type of Facility||
-|MPHD - For-profit / not-for-profit||
-|MPHD - Type of Network||
-|MPHD - Type of Service||
-|MPHD - Urban/ Rural||
+|MPHD - Type of Facility|MPHD - Health center/facility - Private/NGO/FBO<br>MPHD - Community (health worker)<br>MPHD - Mobile clinic/Outreach - private<br>MPHD - Pharmacy<br>MPHD - Hospital - Public<br>MPHD - Hospital-Private /NGO/FBO<br>MPHD - Mobile clinic/Services - public<br>MPHD - Health center/facility - Public<br>MPHD - Service site unspecified|
+|MPHD - For-profit / not-for-profit|MPHD Private not-for-profit<br>MPHD Public/ other<br>MPHD Private for-profit|
+|MPHD - Type of Network|MPHD Networked<br>MPHD Not Networked|
+|MPHD - Type of Service|MPHD Type of service: MNCH<br>MPHD Type of service: Other (incl. malaria)<br>MPHD Type of service: FP/RH|
+|MPHD - Urban/ Rural|MPHD UR - Urban<br>MPHD UR - Rural|
 
 ## How to assign 
 
