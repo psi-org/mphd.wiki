@@ -11,3 +11,4 @@
 * [servers](https://github.com/psi-org/mphd/wiki/servers)
 * [PSI's MPHD Country Matrix](https://github.com/psi-org/mphd/wiki/PSI's-MPHD-Country-Matrix)
 * [Data Nepal](https://github.com/psi-org/mphd/wiki/Data-Nepal)
+* [To Do List for new countries](https://github.com/psi-org/mphd/wiki/Checklist---New-Countries)
