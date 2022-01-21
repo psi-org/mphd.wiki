@@ -26,3 +26,6 @@ To assign the organisation units that qualify to any of the Organisation Unit Gr
 
 There are MPHD awardees across multiple countries, therefore, there may be some confusion at the time of assigning the organisation units to an organisation unit group. The MKA team has standarized these definitions in the following:
 
+|Service Delivery Provider Type|Description / definition|Examples|
+|-------|-------|-------|
+||||
