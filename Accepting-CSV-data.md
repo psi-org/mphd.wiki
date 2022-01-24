@@ -1,3 +1,22 @@
 # Introduction 
 
-The PSI team has multiple data elements that only apply for 
+The PSI team has multiple data elements that only apply internally and thus, they cannot be included in the CSV files. Before exporting the data from the server, please notice that some changes must be performed first.
+
+# Overview
+
+## Steps 
+
+1.  If any of your Health Facilities are reporting data into the FP.3 (Emergency contraception) or FP.4 (Injectable), please sum these up into the "other" category.
+
+2. Remove all data elements related to PSI, including:
+
+|Data Element|Data Set|UID|
+|--------|--------|--------|
+|MPHD - PSI PWI 2.2D_PSI_Number of USG-assisted organizations receiving organizational capacity development support|MPHD Country Quarterly|aE7gShU5C8X|
+|MPHD - PSI PWI 2.2_PSI_Number of MPHD-supported organizations with improved performance|MPHD Country Quarterly|iklcVwdl7ld|
+|MPHD - PSI PWI 1.1 / X.Cut.6_PSI_Momentum Supervision suppoort received during the period (y/n)|MPHD Facility Six Monthly|SINMQ7EXz0x|
+|MPHD - PSI PWI 2.5_PSI_MPHD-supported facilities/outlets  initiated or improved reporting into national HMIS (y/n)|MPHD Facility Six Monthly|iZfas7VFeNB|
+|MPHD - PSI PWI 2.6_PSI_Number of providers trained in high-quality service provision|MPHD Facility Six Monthly|dbkK38teXGw|
+
+
+3. Replace the Default Category Option combination "default" UID from "XfXL6fEveof" to "HllvX50cXC0". 
