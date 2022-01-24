@@ -28,4 +28,14 @@ There are MPHD awardees across multiple countries, therefore, there may be some 
 
 |Service Delivery Provider Type|Description / definition|Examples|
 |-------|-------|-------|
-||||
+|Hospital - public|Hospital providing higher level referral services that is owned by the MOH/government|Regional referral hospital; district referral hospital; military hospital|
+|Hospital – private/NGO/FBO|Hospital providing higher level referral services that is owned by a private for-profit or private not-for profit entity|Mission referral hospital; private maternity hospital; tea estate hospital|
+|Health center/facility – public|Fixed health center or facility that provides primary health outpatient services and limited inpatient services (such as low-risk delivery and newborn care) and/or considered a lower level than a hospital in that country owned by the MOH/government |Community health center; health facility; health post; polyclinic; dispensary|
+|Health center/facility – private/NGO/FBO|Fixed health center or facility that provides primary health outpatient services and mostly limited inpatient services (such as low-risk delivery and newborn care) and/or considered a lower level than a hospital in that country and is owned by a for-profit or not for profit entity, such as an FBO or NGO|Health center; mission health center; private clinic; cabinet; private dispensary; private company health centers (i.e. tea or rubber estate)|
+|Community (health worker)|Provider based in the community that provides outpatient services to that community and/or considered a lower level than a health center in that country |CHWs; HEWs; Community Agents; health post; Community Outreach workers; Health huts; relais|
+|Mobile clinic/services (likely relevant in some settings) - public|Public provider who provides mobile health services in communities, such as family planning or immunization and is supported by the MOH and/or government|Immunization outreach; family planning day clinics|
+|Mobile clinic/outreach - private|Private provider who provides health services in communities or facilities, such as family planning, and is supported by private entities |ShopsPlus mobile outreach teams|
+|Pharmacy|A place where medications are compounded and/or dispensed|Pharmacy; drug shop|
+
+You can also visit: https://docs.google.com/document/d/1xFhnO5S0ZLwemxM_C9CTmYZEC7B7oybf/edit for any updates in this particular Organisation Unit Group Set standardization. 
+
