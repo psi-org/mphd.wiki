@@ -1,12 +1,12 @@
 # Introduction 
 
-The PSI team has multiple data elements that only apply internally and thus, they cannot be included in the CSV files. External Countries, outside PSI, are also able to create their own Data Elements, however, before sending any files to the MKA team, several changes must be performed first. 
+The PSI team has multiple data elements that only apply internally and thus, they cannot be included in the CSV files. External Countries, are also able to create their own Data Elements and indicators, however, before sending any files to the MKA team, several changes must be performed first. 
 
 # Overview
 
 ## Steps for PSI
 
-1.  If any of your Health Facilities are reporting data into the FP.3 (Emergency contraception) or FP.4 (Injectable), please sum these up into the "other" category.
+1. If any of your Health Facilities are reporting data into the FP.3 (Emergency contraception) or FP.4 (Injectable), please sum these up into the "other" category.
 
 2. Remove all data elements related to PSI, including:
 
@@ -20,6 +20,9 @@ The PSI team has multiple data elements that only apply internally and thus, the
 
 
 3. Replace the Default Category Option combination "default" UID from "XfXL6fEveof" to "HllvX50cXC0". 
+
+|All of the PSI steps are performed by the KTT Team|
+|-------|
 
 ## Steps for External Countries
 
