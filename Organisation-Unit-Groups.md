@@ -24,6 +24,8 @@ To assign the organisation units that qualify to any of the Organisation Unit Gr
 
 ## Insights
 
+### Type of Facility
+
 There are MPHD awardees across multiple countries, therefore, there may be some confusion at the time of assigning the organisation units to an organisation unit group. The MKA team has standarized these definitions in the following:
 
 |Service Delivery Provider Type|Description / definition|Examples|
@@ -39,3 +41,8 @@ There are MPHD awardees across multiple countries, therefore, there may be some 
 
 You can also visit: https://docs.google.com/document/d/1xFhnO5S0ZLwemxM_C9CTmYZEC7B7oybf/edit for any updates in this particular Organisation Unit Group Set standardization. 
 
+### Type of Network
+
+|Type of Network|Definition|
+|---------|---------|
+|Networked|Networked private facilities/outlets are those with an association with an existing structured network, often with a common brand and governed by a formal agreement, to  provide socially beneficial health services|
