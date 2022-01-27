@@ -1,10 +1,10 @@
 # Introduction 
 
-The PSI team has multiple data elements that only apply internally and thus, they cannot be included in the CSV files. Before exporting the data from the server, please notice that some changes must be performed first.
+The PSI team has multiple data elements that only apply internally and thus, they cannot be included in the CSV files. Before sending any files to the MKA team, several changes must be performed first. 
 
 # Overview
 
-## Steps 
+## Steps for PSI
 
 1.  If any of your Health Facilities are reporting data into the FP.3 (Emergency contraception) or FP.4 (Injectable), please sum these up into the "other" category.
 
@@ -20,3 +20,9 @@ The PSI team has multiple data elements that only apply internally and thus, the
 
 
 3. Replace the Default Category Option combination "default" UID from "XfXL6fEveof" to "HllvX50cXC0". 
+
+## Steps for External Countries
+
+1. If any of your Health Facilities are reporting data into the FP.3 (Emergency contraception) or FP.4 (Injectable), please sum these up into the "other" category.
+
+2. Replace the Default Category Option Combination "default" to the MKA UID "HllvX50cXC0". As a friendly reminder your current default UID may vary from the one being utilized by PSI (XfXL6fEveof).
