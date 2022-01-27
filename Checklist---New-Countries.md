@@ -13,4 +13,4 @@ To prepare new countries for the MPHD implementation, we recommend that all of t
 |Identify the users that will approve the data|X||
 |Identify the users that will accept the data|X||
 
-As a friendly reminder, these steps are mostly for Organizations that are planning to manually enter the data into your production server. 
+As a friendly reminder, these steps are mostly for PSI Countries, for External Countries using a different server to enter data, please review the article: []()
