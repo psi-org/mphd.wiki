@@ -12,6 +12,3 @@ To prepare new countries for the MPHD implementation, we recommend that all of t
 |Identify users that will enter data into the server, either by importing or by manual data entry|X|X|
 |Identify the users that will approve the data|X|X|
 |Identify the users that will accept the data|X|X|
-
-- [ ] (for unchecked checkbox)
-- [x] (for checked checkbox)
