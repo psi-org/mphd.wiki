@@ -8,9 +8,9 @@ To prepare new countries for the MPHD implementation, we recommend that all of t
 |Facilities - Identify any missing Organisation Units in order to create them|X||
 |Identify users that will assign Data Set to Facilities and Districts|X||
 |Assign Facilities and Districts to Data Sets|X||
-|Use the Hide/Show feature to ensure that only the relevant DEs are available to your organisation|X|X|
-|Identify users that will enter data into the server, either by importing or by manual data entry|X|X|
-|Identify the users that will approve the data|X|X|
-|Identify the users that will accept the data|X|X|
+|Use the Hide/Show feature to ensure that only the relevant DEs are available to your organisation|X||
+|Identify users that will enter data into the server, either by importing or by manual data entry|X||
+|Identify the users that will approve the data|X||
+|Identify the users that will accept the data|X||
 
 As a friendly reminder, these steps are mostly for Organizations that are planning to manually enter the data into your production server. 
