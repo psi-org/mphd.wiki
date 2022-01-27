@@ -1,6 +1,6 @@
 # Introduction 
 
-The PSI team has multiple data elements that only apply internally and thus, they cannot be included in the CSV files. Before sending any files to the MKA team, several changes must be performed first. 
+The PSI team has multiple data elements that only apply internally and thus, they cannot be included in the CSV files. External Countries, outside PSI, are also able to create their own Data Elements, however, before sending any files to the MKA team, several changes must be performed first. 
 
 # Overview
 
