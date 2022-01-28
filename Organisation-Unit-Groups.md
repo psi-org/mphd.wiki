@@ -22,7 +22,7 @@ All organisation units that are part of the MPHD project must be categorized int
 
 To assign the organisation units that qualify to any of the Organisation Unit Groups, you can use the **Assigned Helper App**, available only to authorized users. To learn more about how to use it, please visit the Wiki we created for it, [here](https://github.com/psi-org/mphd/wiki/Assign-Helper-App--(MPHD-implementation)). 
 
-## Insights
+## Standardized Organisation Unit Group Sets
 
 ### Type of Facility
 
