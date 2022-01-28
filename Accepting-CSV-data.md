@@ -40,5 +40,5 @@ Accepted formats:
 
 In general terms, we also allow a simple Excel file to be share with us, containing the following: 
 
-|MKA DE UID|MKA Name|MKA CatCombo UID|MKA CatCombo Name|Your Organization DE UID|Your Organization CatCombo UID|
+|MKA DE UID|MKA DE Name|MKA CatCombo UID|MKA CatCombo Name|Your Organization DE UID|Your Organization CatCombo UID|
 |---------|---------|---------|---------|---------|---------|
