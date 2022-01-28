@@ -32,7 +32,7 @@ The PSI team has multiple data elements that only apply internally and thus, the
 
 ## Data Element Mapping (External countries only)
 
-MKA shared a metadata package to ensure that all Data Elements and Category Option Combinations shared the same UIDs, however, if your organization is currently using their own set of UIDs, we require your organization to share the most updated metadata package in order to map your Data Elements with MKA Data Elements.
+MKA shared a metadata package to ensure that all Data Elements and Category Option Combinations shared the same UIDs, however, if your organization is currently using their own set of UIDs, we require your organization to share the most updated metadata package with the PSI Team in order to map your Data Elements with MKA Data Elements.
 
 Accepted formats:
 1. JSON.
@@ -40,7 +40,5 @@ Accepted formats:
 
 In general terms, we also allow a simple Excel file to be share with us, containing the following: 
 
-|Data Element name|Data Element UID|Category Combination|Category Combination UID|Description of the Data Element if name is not shared with MKA metadata package|
-|---------|---------|---------|---------|---------|
-
-You can send your metadata package to Rodolfo Melia or Juan Flamenco for further handling. 
+|MKA DE UID|MKA Name|MKA CatCombo UID|MKA CatCombo Name|Your Organization DE UID|Your Organization CatCombo UID|
+|---------|---------|---------|---------|---------|---------|
