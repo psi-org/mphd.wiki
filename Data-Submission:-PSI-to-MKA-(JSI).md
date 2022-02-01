@@ -21,5 +21,3 @@ PSI uses multiple data elements that do not have a corresponding metadata equiva
 
 
 3. Replace the Default Category Option combination "default" UID from "XfXL6fEveof" to "HllvX50cXC0". 
-
-|-------|
