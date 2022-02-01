@@ -1,6 +1,6 @@
 # Introduction
 
-PSI allows participant MPHD sub-grantees to electronically submit their data using a standard DHIS2 CSV data files. Metadata UIDs used in your CSV should ideally refer to PSI's DHIS2 Data Elements and Cat Combo Options UIDs, or alternatively as mapping should be provided. See [DHIS2 CSV documentation](https://docs.dhis2.org/en/develop/using-the-api/dhis-core-version-236/data.html#webapi_data_values_csv) to learn about the DHIS2's CSV file conventions.
+PSI allows participant MPHD sub-grantees to electronically submit their data using a standard DHIS2 CSV data files. Metadata UIDs used in your CSV should ideally refer to PSI's DHIS2 Data Elements and Cat Combo Options UIDs, or alternatively a UIDs mapping should be provided. See [DHIS2 CSV documentation](https://docs.dhis2.org/en/develop/using-the-api/dhis-core-version-236/data.html#webapi_data_values_csv) to learn about the DHIS2's CSV file conventions.
 
 ## Org Unit submission
 
