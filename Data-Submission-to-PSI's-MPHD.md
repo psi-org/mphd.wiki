@@ -8,11 +8,11 @@ If the facilities and districts that you will be reporting on do not already exi
 
 ## Data elements and category combination options UIDs
 
-### Data CSV using PSI's MPHD metadata definitions
+### using PSI's MPHD metadata definitions
 
 Your data CSV file must use data elements and cat combo options UIDs as per PSI's MPHD data model. You can see PSI's UIDs on [this template.](https://github.com/psi-org/mphd/blob/main/MPHD%20DEs%20and%20CatCombo%20Mapping.xlsx)
 
-### Using your own metadata definitions
+### using your own metadata definitions
 
 Please send us your data element & category combo options mapping using [this template.](https://github.com/psi-org/mphd/blob/main/MPHD%20DEs%20and%20CatCombo%20Mapping.xlsx)
 
