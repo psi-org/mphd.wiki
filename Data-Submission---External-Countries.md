@@ -2,21 +2,24 @@
 
 The MKA Team shared a metadata package that includes all data elements and category combinations required to submit data. During the process of data submission External Countries have the option to submit their data directly to the MKA Team or to PSI. 
 
-## Steps for External Countries
+## Data Submission to PSI
 
-1. If any of your Health Facilities are reporting data into the FP.3 (Emergency contraception) or FP.4 (Injectable), please sum these up into the "other" category.
+If you require our assistance to submit your data files in your behalf, we require a series of steps to be performed previously. 
 
-2. Replace the Default Category Option Combination "default" to the MKA UID "HllvX50cXC0". As a friendly reminder your current default UID may vary from the one being utilized by PSI (XfXL6fEveof).
+### Using MKA metadata package
 
-## Data Element Mapping (External countries only)
+1. Send your organisation unit tree to ensure that your organisation units exist within our servers. To do so, please use the file available [here.](https://github.com/psi-org/mphd/blob/main/Facility%20Template.xlsx)
 
-MKA shared a metadata package to ensure that all Data Elements and Category Option Combinations shared the same UIDs, however, if your organization is currently using their own set of UIDs, we require your organization to share the most updated metadata package with the PSI Team in order to map your Data Elements with MKA Data Elements.
+2. If any of your Health Facilities are reporting data into the FP.3 (Emergency contraception) or FP.4 (Injectable), please sum these up into the "other" category.
 
-Accepted formats:
-1. JSON.
-2. CSV.
+### Using your own metadata package (Own data elements and category combinations). 
 
-In general terms, we also allow a simple Excel file to be share with us, containing the following: 
+1. Send your organisation unit tree to ensure that your organisation units exist within our servers. To do so, please use the file available [here.](https://github.com/psi-org/mphd/blob/main/Facility%20Template.xlsx) 
 
-|MKA DE UID|MKA DE Name|MKA CatCombo UID|MKA CatCombo Name|Your Organization DE UID|Your Organization CatCombo UID|
-|---------|---------|---------|---------|---------|---------|
+2. Please send us your data element mapping using the file available [here.](https://github.com/psi-org/mphd/blob/main/MPHD%20DEs%20and%20CatCombo%20Mapping.xlsx)
+
+## Data Submission to MKA
+
+For submissions directly to MKA, we suggest checking the following:
+
+1. 
