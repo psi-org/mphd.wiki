@@ -14,5 +14,5 @@ Your data CSV file must use data elements and cat combo options UIDs as per PSI'
 
 ### using your own metadata definitions
 
-Please send us your data element & category combo options mapping to PSI's MPHD UIDs using [this template.](hhttps://github.com/psi-org/mphd/blob/main/MPHD%20DEs%20and%20CatOptionCombo%20Mapping.xlsx)
+Please send us your data element & category combo options mapping to PSI's MPHD UIDs using [this template.](https://github.com/psi-org/mphd/blob/main/MPHD%20DEs%20and%20CatOptionCombo%20Mapping.xlsx)
 
