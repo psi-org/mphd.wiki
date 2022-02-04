@@ -13,4 +13,8 @@ To access this report, follow:
 
 1. Go to your apps and select the "Reports" app. 
 
-2. Go to "Standard Report" and search for "MPHD submission status
+2. Go to "Standard Report" and search for "MPHD submission status".
+
+3. In the "Country name" select the country you would like to check the current approval and acceptance status.
+
+4. Select the reporting period, currently, this is hard coded for Six-monthly period starting April. This does not mean 
