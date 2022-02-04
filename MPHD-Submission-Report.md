@@ -17,4 +17,6 @@ To access this report, follow:
 
 3. In the "Country name" select the country you would like to check the current approval and acceptance status.
 
-4. Select the reporting period, currently, this is hard coded for Six-monthly periods starting April. This does not mean 
+4. Select the reporting period, currently, this is hard coded for Six-monthly periods starting April. 
+
+5. Select "Run". The report will generate showing all of the current data sets from the MPHD project, with their respective approval and acceptance status. If the cell is empty it means that the data set, during the reporting period, has not been accepted or approved. 
