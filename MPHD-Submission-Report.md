@@ -17,4 +17,4 @@ To access this report, follow:
 
 3. In the "Country name" select the country you would like to check the current approval and acceptance status.
 
-4. Select the reporting period, currently, this is hard coded for Six-monthly period starting April. This does not mean 
+4. Select the reporting period, currently, this is hard coded for Six-monthly periods starting April. This does not mean 
