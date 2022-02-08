@@ -9,8 +9,9 @@ To setup a new MPHD country implementation, the checklist below should serve as 
 |Identify user that will assign Data Set to Facilities and Districts via assign app|X|X|
 |Assign Facilities and Districts to Data Sets & Org Unit Groups|X|X|
 |Setup Hide/Show feature for country so only relevant DEs are available on datasets|X|X|
+|submit country level D2A|X|optional|
 |If data import is required, complete Excel Template [LINK] for Data Elements and Category Option Combo mapping|X|X|
-|Identify users that will enter data into the server, either by importing or by manual data entry|X|X|
+|Identify users that will enter data into the server. If import is required, provide user details for import testing.|X|X|
 |Identify the users that will approve the data|X|X|
 
 For data import, please refer to [Data Submission to PSI's MPHD](https://github.com/psi-org/mphd/wiki/Data-Submission-to-PSI's-MPHD) for details in how to provide the perfect CSV data file, or a mapping between submitted UIDs and PSI MPHD UIDs
