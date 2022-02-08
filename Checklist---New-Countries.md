@@ -10,7 +10,7 @@ To setup a new MPHD country implementation, the checklist below should serve as 
 |Assign Facilities and Districts to Data Sets & Org Unit Groups|X|X|
 |Setup Hide/Show feature for country so only relevant DEs are available on datasets|X|X|
 |Prepare and submit to dev team country level D2A|X|optional|
-|If data import* is required, complete Excel Template [LINK] for Data Elements and Category Option Combo mapping|X|X|
+|If data import* is required, complete [Excel Template](https://github.com/psi-org/mphd/blob/main/MPHD%20DEs%20and%20CatOptionCombo%20Mapping.xlsx) for Data Elements and Category Option Combo mapping|X|X|
 |Identify users that will enter data into the server. If import is required, provide user details for user doing import testing.|X|X|
 |Identify the users that will approve the data|X|X|
 
