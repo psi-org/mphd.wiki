@@ -5,7 +5,7 @@ To setup a new MPHD country implementation, the checklist below should serve as 
 |Action|PSI Country|External Country|
 |--------|--------|--------|
 |Facilities -  Identify existing and missing Organisation Units in PSI data server. Create missing ones.||X|
-|Facilities - Complete & submit Excel template [LINK] for external Organisation Units (Facilities and Districts)|X||
+|Facilities - Complete & submit [Excel template](https://github.com/psi-org/mphd/blob/main/Facility%20Template.xlsx) for external Organisation Units (Facilities and Districts)|X||
 |Identify user that will assign Data Set to Facilities and Districts via assign app|X|X|
 |Assign Facilities and Districts to Data Sets & Org Unit Groups|X|X|
 |Setup Hide/Show feature for country so only relevant DEs are available on datasets|X|X|
