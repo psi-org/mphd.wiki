@@ -1,17 +1,16 @@
 # Introduction
 
-To prepare new countries for the MPHD implementation, we recommend that all of the following items apply to your organisation. As a friendly reminder, recommendations to PSI countries versus external countries may vary.
+To setup a new MPHD country implementation, the checklist below should serve as a guideline on the preparation steps.
 
-|Action|PSI Countries|External Countries|
+|Action|PSI Country|External Country|
 |--------|--------|--------|
-|Facilities - Complete Excel Template for Organisation Units||X|
-|Facilities - Identify any missing Organisation Units in order to create them|X||
-|Identify users that will assign Data Set to Facilities and Districts|X||
-|Assign Facilities and Districts to Data Sets|X||
-|Use the Hide/Show feature to ensure that only the relevant DEs are available to your organisation|X||
-|Complete Excel Template for Data Elements and Category Option Combo||X|
+|Facilities -  Identify existing and missing Organisation Units in PSI data server. Create missing ones.||X|
+|Facilities - Complete & submit Excel template [LINK] for external Organisation Units (Facilities and Districts)|X||
+|Identify user that will assign Data Set to Facilities and Districts via assign app|X|X|
+|Assign Facilities and Districts to Data Sets & Org Unit Groups|X|X|
+|Setup Hide/Show feature for country so only relevant DEs are available on datasets|X|X|
+|If data import is required, complete Excel Template [LINK] for Data Elements and Category Option Combo mapping|X|X|
 |Identify users that will enter data into the server, either by importing or by manual data entry|X|X|
-|Identify the users that will approve the data|X||
-|Identify the users that will accept the data|X||
+|Identify the users that will approve the data|X|X|
 
-As a friendly reminder, these steps are mostly for PSI Countries, for External Countries using a different server to enter data, please review the article: [Data Submission to PSI's MPHD](https://github.com/psi-org/mphd/wiki/Data-Submission-to-PSI's-MPHD)
+For data import, please refer to [Data Submission to PSI's MPHD](https://github.com/psi-org/mphd/wiki/Data-Submission-to-PSI's-MPHD) for details in how to provide the perfect CSV data file, or a mapping between submitted UIDs and PSI MPHD UIDs
