@@ -1,4 +1,4 @@
-# Nepal Support record
+# Nepal Organisation Unit Record
 
 Last updated: 2/7/2022
 
@@ -11,6 +11,9 @@ Last updated: 2/7/2022
 |Nov 11/2021|Sent confirmation of Organisation Unit Tree|Juan Flamenco<br>Mario Lopez|Nov 11/2021|Sent Organisation Unit tree to JSI|None|
 |Nov 29/2021|Received confirmation from JSI that Organisation Unit Tree is done|Juan Flamenco<br>Mario Lopez|Nov 29/2021|Confirmed that Organisation Unit Tree is showed as intended|JSI Test Server|
 
+# Nepal Data Records
 
-
-
+|Data of contact|Contact description|Supported by|Date of action|Action taken|Period|
+|--------|--------|--------|--------|--------|--------|
+|Jan 26/2022|First data CSV sent including Nov 2021 information|Juan Flamenco<br>Rodolfo Melia|January 31/2022<br>Feb 01/2022|Review CSV file<br>Sent email address to request CSV mapping<br>|Monthly|
+|Feb 4/2022|Provide CSV mapping template|Juan Flamenco|Feb 8/2022|Pending mapping template review|Monthly|
