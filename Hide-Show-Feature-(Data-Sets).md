@@ -62,6 +62,10 @@ As an example, below an screenshots for which T_El Salvador - **SV_TEST_IPC** ha
     <img src="https://github.com/psi-org/mphd/blob/main/Hide%20Show%20Feature/Example2.png"/>
 </span>
 
-## NOTE
+## Data Sets currently available
 
-As of Nov 10th 2021, this feature is not deployed to any Data Set. On the mean time Category Option should be edited and assigned to all countries that apply, in preparation to the deployment of the updated data sets.
+The following data sets are now available in a hide/show form. 
+
+|Data Set|Date deployed|
+|---------|---------|
+|**MPHD_DS_FM**|MPDH Facility Monthly Data Set|
