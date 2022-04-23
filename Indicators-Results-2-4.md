@@ -47,6 +47,10 @@ This Events program was created in order to report data for indicator PWI 3.2 - 
 
 This program was modified in order to report for PSI only indicators that were modified when indicators results 2 through 4 were provided.
 
-|Event|Type of event|Replacing|New Indicator(If applies)|
+|Event|Type of event|Replacing|New Indicator|
 |-------|-------|-------|-------|
 |Innovations (IN.1)|Newly supported and demonstrated uptake<br>Newly supported and did not demonstrate uptake<br>Ongoing and demonstrated uptake<br>Ongoing and did not demonstrate uptake|PWI 3.1 Number of MNCH/FP/RH service delivery innovations designed and tested|PWI 3.1 Number of innovations supported through MPHD|
+|Digital (DIG.1)|Name of global good used in which digital health solutions are developed or strengthened by MOMENTUM<br>Number of activities/Description in which digital health solutions are developed or strengthened by MOMENTUM|New|Number of activities that include a component in which digital health solutions are developed or strengthened by MPHD with the aim to improve equity, quality, and/or resource optimization for better health outcomes|
+|Partnership(PSE.1)|International or national public-private partnership<br>Between a Health and educational institution<br>Between a Health and corporate or philanthropic organization<br>Between a Health and non-Health organization<br>Combination of 2 or more|Number of non-corporate/non-philanthropic partnerships developed in support of MOMENTUM results|Number of partnerships supported, facilitated, or catalyzed by MPHD|
+
+
