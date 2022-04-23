@@ -46,3 +46,7 @@ This Events program was created in order to report data for indicator PWI 3.2 - 
 ## MPHD Events
 
 This program was modified in order to report for PSI only indicators that were modified when indicators results 2 through 4 were provided.
+
+|Event|Type of event|Replacing|New Indicator(If applies)|
+|-------|-------|-------|-------|
+|Innovations (IN.1)|Newly supported and demonstrated uptake<br>Newly supported and did not demonstrate uptake<br>Ongoing and demonstrated uptake<br>Ongoing and did not demonstrate uptake|PWI 3.1 Number of MNCH/FP/RH service delivery innovations designed and tested|PWI 3.1 Number of innovations supported through MPHD|
