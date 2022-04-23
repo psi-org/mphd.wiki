@@ -28,3 +28,21 @@ For this form, two sections were created to report data at a quarterly manner as
 |Adaptive Learning|CE.2 Number of approaches implemented by MOMENTUM that engage the community<br>CE.2 Name/Description of approaches implemented by MOMENTUM that engage the community|Access to information<br>Accountability of Institutions<br>Assessment<br>Decision making<br>Local capacity to advocate<br>Referral mechanisms<br>Other<br>|PWI 2.4 - Number of approaches implemented by MPHD that engage the community|
 |Adaptive Learning|AL.2 Number of targeted actors receiving AL support from MOMENTUM<br>AL.2 Number of targeted actors using data generated through their monitoring systems to modify activities or strategies<br>AL.2 Description of targeted actor, data used and program modifications|No disaggregation|PWI 3.3 - Percent of targeted actors using data generated through their monitoring systems to modify activities or strategies|
 
+# Events Programs
+
+## New
+
+### MPHD KM Events
+
+This Events program was created in order to report data for indicator PWI 3.2 - Number of knowledge-sharing events relevant to MOMENTUM either hosted by MPHD or in which MPHD staff substantially participated. This is currently the only indicator where an unique program was set for. 
+
+|Type of Event|Options|
+|-------|-------|
+|Virtual|Webinar<br>Dissemination meeting<br>Panel Session at Conference<br>Workshop<br>Project Launch Event<br>Community of practice meeting<br>Presentation to USAID HQ/Missions<br>Virtual Learning Exchange<br>Other<br>|
+|In Person|Dissemination meeting<br>Panel Session at Conference<br>Workshop<br>Project Launch Event<br>Community at practice meeting<br>Presentation to USAID HQ/Missions<br>Other<br>|
+
+## Updates
+
+## MPHD Events
+
+This program was modified in order to report for PSI only indicators that were modified when indicators results 2 through 4 were provided.
