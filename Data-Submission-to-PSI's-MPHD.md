@@ -16,6 +16,14 @@ Your data CSV data value file must use data elements and cat combo options UIDs 
 
 Please send us your data element & category combo options mapping to PSI's MPHD UIDs using [this template.](https://github.com/psi-org/mphd/blob/main/MPHD%20DEs%20and%20CatOptionCombo%20Mapping.xlsx)
 
+#### How to use Mapping form
+
+This form is an Excel document that contains 5 sheets, where only 2 of these need to be filled out, "DE" sheet where the data elements are listed and "CatOptCombos" where the Category Option Combination are listed. To provide more context, a data CSV file contains Data Elements and their respective Category Option Combination, to properly map data elements outside PSI server we require them to be included in the document. Category Option Combination are simply a combination of categories that a data element can be disaggregated into, e.g. Gender, Age, Type of Facility, etc.
+
+#### DE Section
+
+In this section, you need to list all data elements that your organization/server is using in order to match the data elements found at the "PSI DEs", in essence what we need is the data element name and their respective UID. For the record, when an user downloads the data 
+
 ### Generating CSV data values files
 
 DHIS has a data export app which allows to generate the files with the correct format. Read about [DHIS export/ import app.](https://docs.dhis2.org/en/use/user-guides/dhis-core-version-master/maintaining-the-system/importexport-app.html)
