@@ -68,4 +68,5 @@ The following data sets are now available in a hide/show form.
 
 |Data Set|Date deployed|
 |---------|---------|
-|**MPHD_DS_FM**|MPDH Facility Monthly Data Set|
+|MPHD Facility Monthly|April 21st, 2022|
+|MPHD Facility Six-Monthly|April 21st, 2022|
