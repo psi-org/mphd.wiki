@@ -9,4 +9,5 @@
 
 |Date of contact|Contact description|Supported by|Date of action|Action taken|Period|
 |--------|--------|--------|--------|--------|--------|
-|
+|Jan 21st|Confirmation for data submission from Research Analyst|Juan Flamenco<br>Mario Lopez|Proceed to prepare,test and send Benin data to JSI|Q3-Q4 2021|
+|Jan 21st|
