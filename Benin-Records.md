@@ -3,11 +3,13 @@
 |Date received|Contact description|Assisted by|Date of action|Action taken|Server|
 |-------|-------|-------|-------|-------|-------|
 |Dec 9th, 2021|First Organisation Unit Submission to JSI|Juan Flamenco|Dec 9th|Send Organisation Unit from Benin to JSI|None|
-|Jan 11th, 2022|Organisation Unit confirmation request from JSI|Mario Lopez|Confirmed Organisation Unit is what we expected|test.usaidmomentum|
+|Jan 11th, 2022|Organisation Unit confirmation request from JSI|Mario Lopez|Jan 11th|test.usaidmomentum|
 
 # Data Records
 
 |Date of contact|Contact description|Supported by|Date of action|Action taken|Period|
 |--------|--------|--------|--------|--------|--------|
-|Jan 21st|Confirmation for data submission from Research Analyst|Juan Flamenco<br>Mario Lopez|Proceed to prepare,test and send Benin data to JSI|Q3-Q4 2021|
-|Jan 21st|
+|Jan 21st, 2022|Confirmation for data submission from Research Analyst|Juan Flamenco<br>Mario Lopez|Jan 21st, 2022|Proceed to prepare, test and send Benin data to JSI|Q3-Q4 2021|
+|Jan 24th, 2022|Receipt confirmation from JSI Team|Mario Lopez|Jan 24th, 2022|Acknowledge|Q3-Q4 2021|
+|Feb 18th, 2022|Reported issue with missing data element for FP.RH.6 Indicator|Juan Flamenco|Feb 22nd, 2022|Match Data Element Number of MOMENTUM-assisted service delivery sites providing Family Planning (FP) information and/or services<br> with<br> Number of MOMENTUM-supported facilities with FP/RH support reporting in previous three months|Q3-Q4 2021|
+|Feb 24th, 2022|Receipt confirmation from JSI Team|Juan Flamenco|Feb 24th, 2022|Acknowledge|Q3-Q4 2021|
