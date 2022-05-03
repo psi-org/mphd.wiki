@@ -22,7 +22,13 @@ This form is an Excel document that contains 5 sheets, where only 2 of these nee
 
 #### DE Section
 
-In this section, you need to list all data elements that your organization/server is using in order to match the data elements found at the "PSI DEs", in essence what we need is the data element name and their respective UID. For the record, when an user downloads the data 
+In this section, you need to list all data elements that your organization/server is using in order to match the data elements found at the "PSI DEs", in essence what we need is the data element name and their respective UID. For the record, when an user downloads the data from the import/export tool, this is what you receive:
+
+![image](https://user-images.githubusercontent.com/89592984/166410532-10e52e89-3a5d-4562-88e5-7534e9b20fdf.png)
+
+The green arrow shows the data element UID, the red arrow is the UID of the Category Option Combination, which is also a must at the time of mapping. Organisation Units can be shared later, as long as we understand that mapping between the data elements that you have on your servers versus what is in our server, it will work.
+
+The UID of those data element and their respective names (which can be found in the maintenance app) needs to be compared with the UID which can be found in the sheet "PSI DEs", "PSI Cat Combos Facility" and "PSI Cat Combos District". 
 
 ### Generating CSV data values files
 
