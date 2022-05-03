@@ -28,7 +28,13 @@ In this section, you need to list all data elements that your organization/serve
 
 The green arrow shows the data element UID, the red arrow is the UID of the Category Option Combination, which is also a must at the time of mapping. Organisation Units can be shared later, as long as we understand that mapping between the data elements that you have on your servers versus what is in our server, it will work.
 
-The UID of those data element and their respective names (which can be found in the maintenance app) needs to be compared with the UID which can be found in the sheet "PSI DEs", "PSI Cat Combos Facility" and "PSI Cat Combos District". 
+The UID of those data element and their respective names (which can be found in the maintenance app) needs to be compared with the UID which can be found in the sheet "PSI DEs", "PSI Cat Combos Facility" and "PSI Cat Combos District".
+
+To give a little bit more context, an already worked file should look like this:
+
+![image](https://user-images.githubusercontent.com/89592984/166412509-5987d282-c148-4b8a-8d51-cf2bea61509a.png)
+
+![image](https://user-images.githubusercontent.com/89592984/166412562-18c67c6f-f1b8-4254-b02e-f294a52bea14.png)
 
 ### Generating CSV data values files
 
