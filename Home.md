@@ -3,10 +3,10 @@ Welcome to the mphd wiki!
 
 1. PSI's momentum setup 
 - Using events for MPHD
-- PSI's MPHD data flow and servers
-- PSI's MPHD Dataset hide/show & translations
+**- PSI's MPHD data flow and servers**
+**- PSI's MPHD Dataset hide/show & translations**
 - MPHD Data Acceptance & approval
-- MPHD eSubmissions to PSI
+**- MPHD eSubmissions to PSI**
 - MPHD eSubmission to MKA
 
 
@@ -19,14 +19,14 @@ Welcome to the mphd wiki!
 
 
 3. Tools
-- Org Unit export report
-- Assign App
-- Submission status app
-- Data Dict app
+**- Org Unit export report**
+**- Assign App**
+**- Submission status app**
+**- Data Dict app**
 
 4. Other docs
-- Momentum indicators
-- Momentum validations
+**- Momentum indicators**
+**- Momentum validations**
 
 
 
