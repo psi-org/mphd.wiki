@@ -21,15 +21,27 @@ The space surrounded by a black square are the tabs, while the space surrounded 
 
 # Features
 
+Special features were designed to improve the overall usability of these data sets. 
+
 ## Hide/Show
+
+We understand that not all data elements that are part of these data sets are required to be submitted by every country, thus, to only show what matters to each country a hide and show feature was designed. This hide and show feature utilizes a script included in the custom HTML form, plus a set of fake category options and categories to trigger the hide and show effect. 
+
+### How it works
+
+With a combination of categories options, categories and script (which we included at the end of this article), it is possible to hide tabs or sections from a data sets. Please notice that we recommended download the metadata package included at the very end of this article and importing them to your DHIS2 instance. To learn about how to use the application in a real enviornment, please review this [Hide & Show](https://github.com/psi-org/mphd/wiki/Hide-Show-Feature-(Data-Sets)) article. 
 
 ## Translations
 
-## Download
+We understand that English is not the main language of some MPHD supported countries, however, we also understand DHIS2 limitations when it comes to multilingual. DHIS2 allows user to set up translations for certain items within a data element and data set, however, when it comes to custom data sets, it is not possible to translate most of the items inherently. To workaround this, we link a set of options sets (and their options) to each of the data sets. 
 
-Structure
-- Tabs by thematic area
-- Custom sections
+### How it works
+
+
+
+## Downloads
+
+
 
 Hide Show
 - Why
