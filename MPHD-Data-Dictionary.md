@@ -8,13 +8,15 @@ This application allows the user to have a list of all data elements, their resp
 
 To access and use the application, simply go to your application dashboard and select **MPHD Data Dictionary**. To install the application, please go to the final section to download the necessary resources.
 
-As soon as you open the application, the user will be able to see the list of all data elements and their respective data sets (if they are part of an additional data set) and data reporting frequency. 
+
+
+As soon as you open the application, the user will be able to see the list of all data elements and their respective data sets (if they are part of an additional data set) and data reporting frequency. To change the data sets, the user can select settings, located in the right upper corner of the screen and add or remove data sets as required. 
 
 
 
+Please notice that if a data element is part of the two or more data sets from the selected data sets it will be highlighted in red. This is intended and it is to avoid data elements duplication from data set to data set, if custom data sets are to be planned to be used.
 
-Purpose: ensure that you are not duplicaiting DEs, understand the frequency of data colelction
 
-How to use
 
-Donwload here
+# How to download
+
