@@ -6,5 +6,6 @@ It is often common that mistaken can occur at the time of data entry, either wit
 
 ## Facility Monthly & Facility Six-Monthly
 
-|Validation name|Instruction|Left|Operation|Right|
-|--------|--------|--------|--------|--------|
+|Validation name|Period|Instruction|Left|Operation|Right|
+|--------|--------|--------|--------|--------|--------|
+|MPHD FM - CH.1 Diarrhea 0-59d|Monthly|CH.1 Number of treated diarrhea cases 0-59d (ORS + ORS & Zinc; Left side) is greater than the total number of diarrhea cases 0-59d (diagnosed; Right side). Please review.|CH.1 Diarrhea treated (ORS + ORS & Zinc)|<=|CH1 Diarrhea Diagnosed|
