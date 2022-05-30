@@ -26,7 +26,8 @@ Please login using your credentials to PSI's DHIS2 production server.
 
 |Text|Related to Data Set|
 |---------|---------|
-|**MPHD_DS_FM**|MPDH Facility Monthly Data Set|
+|**MPHD_DS_FM**|MPHD Facility Monthly Data Set|
+|**MPHD_DS_FSM**|MPHD Facility Six Monthly Data Set|
 
 <span style="clear: both;width: 100%;box-sizing: border-box;">
     <!-- Your image -->
