@@ -29,9 +29,9 @@
 
 # Tools and additional documentation
 
-## MPHD unique designed tools
+## MPHD custom tools
 
-* [Organisation Unit Export Tool](https://github.com/psi-org/mphd/wiki/MPHD-Organisation-Unit-Export-Report)
+* [Organisation Unit Export Report](https://github.com/psi-org/mphd/wiki/MPHD-Organisation-Unit-Export-Report)
 * [Assign Helper App](https://github.com/psi-org/mphd/wiki/Assign-Helper-App--(MPHD-implementation))
 * [MPHD Hide and Show](https://github.com/psi-org/mphd/wiki/Hide-Show-Feature-(Data-Sets))
 * [MPHD Data Dictionary](https://github.com/psi-org/mphd/wiki/MPHD-Data-Dictionary)
