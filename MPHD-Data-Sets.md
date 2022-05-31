@@ -57,5 +57,7 @@ Which provides a final result, when changing the system/database language to Fre
 
 Please find below all the links that you will need to include custom data sets, hide/show and translation features to your configuration.
 
-|Element Type|Feature|Link|
-|----------|----------|----------|
+|Element Type|Name (Click name to download file)|
+|----------|----------|
+|Data Set|**[MPHD Facility Monthly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20Facility%20Monthly.html)**<br>**[MPHD Facility Six-Monthly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20Facility%20Six%20Monthly.html)**<br>**[MPHD District Quarterly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20District%20Quarterly.html)**<br>**[MPHD District Six-Monthly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20District%20Six%20Monthly.html)**<br>**[MPHD Country Quarterly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20Country%20Quarterly.html)**<br>**[MPHD Country/Global Quarterly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20Country%20Six%20Monthly.html)**|
+|Metadata|Category Options<br>Category<br>Option Sets|
