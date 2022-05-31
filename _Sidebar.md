@@ -25,18 +25,24 @@
 * [Index](https://github.com/psi-org/mphd/wiki/PSI's-MPHD-Country-Matrix)
 * [Benin](https://github.com/psi-org/mphd/wiki/Benin-Records)
 * [Burundi](https://github.com/psi-org/mphd/wiki/Burundi-Record)
-* [Nepal](https://github.com/psi-org/mphd/wiki/Nepal-Record]
+* [Nepal](https://github.com/psi-org/mphd/wiki/Nepal-Record)
 * [New Countries Checklist](https://github.com/psi-org/mphd/wiki/Checklist---New-Countries)
 
 # Tools and additional documentation
 
 ## MPHD unique designed tools
 
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Organisation Unit Export Tool](https://github.com/psi-org/mphd/wiki/MPHD-Organisation-Unit-Export-Report)
+* [Assign Helper App](https://github.com/psi-org/mphd/wiki/Assign-Helper-App--(MPHD-implementation))
+* [MPHD Data Dictionary](https://github.com/psi-org/mphd/wiki/MPHD-Data-Dictionary)
+* [MPHD Submission Status Report](https://github.com/psi-org/mphd/wiki/MPHD-Submission-Report)
+
+## Other documentation
+
+* [MPHD Indicators](https://github.com/psi-org/mphd/wiki/MPHD-Indicators)
+* [MPHD Validations](https://github.com/psi-org/mphd/wiki/MPHD-Validations)
+* [MPHD Organisation Unit Groups](https://github.com/psi-org/mphd/wiki/Organisation-Unit-Groups)
+* [JSI General contact information](https://github.com/psi-org/mphd/wiki/JSI-General-Information)
 
 
 
