@@ -9,9 +9,3 @@
 | Niger	     | No	    | Dec-21	   | FYQ1+FYQ2 2022  | Jun 15th 2022    | pending
 | Uganda     | ?	    | Dec-21	   | FYQ1+FYQ2 2022  | Jun 15th 2022    | pending
 
-*Indonesia and Nepal data is to be entered/ imported into the MPHD server only
-
-FY Q1: Oct - Dec
-FY Q2: Jan - Mar
-FY Q3: Apr - Jun
-FY Q4: Jul - Sep
