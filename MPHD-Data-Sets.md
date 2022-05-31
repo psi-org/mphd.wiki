@@ -39,30 +39,23 @@ We understand that English is not the main language of some MPHD supported count
 
 By linking each term utilized in the HTML code used to create the custom forms, to an option from an option code, it is possible to use the inherent DHIS2 translation tools to translate each term. In the following image, there is a comparison between the HTML code and an option set, to give this a much richer context.
 
-![imagen](https://user-images.githubusercontent.com/89592984/171081130-31797575-4744-435a-a28b-0af021e2c9f8.png)
+![imagen1](https://user-images.githubusercontent.com/89592984/171081130-31797575-4744-435a-a28b-0af021e2c9f8.png)
 
 Image above, shows the term utilized for "MPHD - FP.RH.7 Number of facilities where MOMENTUM supported introduction/re-introduction of new FP methods" which reflects in the option set "MPHD - District Quarterly (Terms)" as follows:
 
-![imagen](https://user-images.githubusercontent.com/89592984/171081765-3c8680d5-d720-412f-a18f-648b4be98b06.png)
+![imagen2](https://user-images.githubusercontent.com/89592984/171081765-3c8680d5-d720-412f-a18f-648b4be98b06.png)
 
 This term translation to French (which is the second language we have supported throughout this project) is done via the option set inheret ability to assign translation.
 
-![imagen](https://user-images.githubusercontent.com/89592984/171082628-8ad9163b-4421-4f74-96c1-119d70f451d7.png)
+![imagen3](https://user-images.githubusercontent.com/89592984/171082628-8ad9163b-4421-4f74-96c1-119d70f451d7.png)
 
+Which provides a final result, when changing the system/database language to French, of:
 
-## Downloads
+![imagen4](https://user-images.githubusercontent.com/89592984/171083070-d45eb144-1ee4-48db-b7d7-8abb35803378.png)
 
+## Download
 
+Please find below all the links that you will need to include custom data sets, hide/show and translation features to your configuration.
 
-Hide Show
-- Why
-- How does work (fake Categories)
-
-Translations
-- Why
-- Use of opiton sets
-
-
-Sample code (link repository)
-- Monthly dataset
-
+|Element Type|Feature|Link|
+|----------|----------|----------|
