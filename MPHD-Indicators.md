@@ -1,8 +1,8 @@
 # MPHD Indicators
 
-Find below the list of indicators part of the MPHD effort, please notice that these indicators are not technically reported to JSI, however, they work as a reference to determine which data elements are relevant to the organization.
+Find below the list of indicators based on the Momentum M&E handbook. All the UIDs used for numerators and denominators use the provided metadata by JSI/ Momentum. Please notice that these indicators are not directly transmitted to JSI.
 
-|Indicator Name|Numerator|Num UID|Denominator|UID|
+|Indicator Name|Numerator|Num UID|Denominator|Den UID|
 |----------|----------|----------|----------|----------|
 |CH.1 % of children 0-59 months with diarrhea treated with ORS in MPHD-supported areas|Number of children 0-59 months of age classified with diarrhea treated with ORS in MPHD-supported areas|`#{QkEzO7YldGz}`|Number of children 0-59 months of age classified with diarrhea in MPHD-supported areas|`#{ZXeMzUkXMqh}`|
 |MPHD CH.1n Number of children 0-59 months with diarrhea treated in MPHD-supported areas [ch.1]|Number of children 0-59 months of age classified with diarrhea treated with ORS + zinc in MPHD-supported areas|`#{q4U5FXdNEAH}`|1|`1`|
