@@ -2,10 +2,10 @@
 
 # PSI MOMEMTUM set up
 
-## Data Entry
+## Data Capture
 
 * [Data Sets](https://github.com/psi-org/mphd/wiki/MPHD-Data-Sets)
-* [Events Programs](https://github.com/psi-org/mphd/wiki/MPHD-Events-Program)
+* [electronic Submissions](https://github.com/psi-org/mphd/wiki/Data-Submission-to-PSI's-MPHD)
 * [Results 2-4](https://github.com/psi-org/mphd/wiki/Indicators-Results-2-4)
 
 ## Approval Workflow
@@ -15,7 +15,6 @@
 
 ## Submission
 
-* [PSI Submission](https://github.com/psi-org/mphd/wiki/Data-Submission-to-PSI's-MPHD)
 * [MKA Submission](https://github.com/psi-org/mphd/wiki/Data-Submission:-PSI-to-MKA-(JSI))
 
 # Country Data and Submission Status
@@ -41,6 +40,7 @@
 ## Other documentation
 
 * [MPHD Indicators](https://github.com/psi-org/mphd/wiki/MPHD-Indicators)
+* [PSI Program indicators](https://github.com/psi-org/mphd/wiki/MPHD-Events-Program)
 * [MPHD Validations](https://github.com/psi-org/mphd/wiki/MPHD-Validations)
 * [MPHD Organisation Unit Groups](https://github.com/psi-org/mphd/wiki/Organisation-Unit-Groups)
 * [JSI General contact information](https://github.com/psi-org/mphd/wiki/JSI-General-Information)
