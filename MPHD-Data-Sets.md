@@ -37,6 +37,17 @@ We understand that English is not the main language of some MPHD supported count
 
 ### How it works
 
+By linking each term utilized in the HTML code used to create the custom forms, to an option from an option code, it is possible to use the inherent DHIS2 translation tools to translate each term. In the following image, there is a comparison between the HTML code and an option set, to give this a much richer context.
+
+![imagen](https://user-images.githubusercontent.com/89592984/171081130-31797575-4744-435a-a28b-0af021e2c9f8.png)
+
+Image above, shows the term utilized for "MPHD - FP.RH.7 Number of facilities where MOMENTUM supported introduction/re-introduction of new FP methods" which reflects in the option set "MPHD - District Quarterly (Terms)" as follows:
+
+![imagen](https://user-images.githubusercontent.com/89592984/171081765-3c8680d5-d720-412f-a18f-648b4be98b06.png)
+
+This term translation to French (which is the second language we have supported throughout this project) is done via the option set inheret ability to assign translation.
+
+![imagen](https://user-images.githubusercontent.com/89592984/171082628-8ad9163b-4421-4f74-96c1-119d70f451d7.png)
 
 
 ## Downloads
