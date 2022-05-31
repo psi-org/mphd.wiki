@@ -1,14 +1,15 @@
 # Introduction
 
-Part of the metadata package of JSI included pre-established data sets, however, to avoid the navigation over multiple data elements that were not relevant to each country, a set of personalized data sets were designed, with a combination of HTML and CSS programming language. 
+Using the metadata published by (Data Elements and corresponding Category Combinations) PSI created data sets at country, district and facility level, based on the standardised reporting level and the internal reporting frequency. For presentation purposes, PSI decided to customise the layouts, as well as to include a custom functionality to hide sections not applicable to each specific country. The custom datasets just use standard HTML, CSS and Javascript. 
 
 ## Data Set structure
 
-Currently, the MPHD project within PSI counts with 6 data sets, divided in tabs which are related to the health areas that the data elements belong to. On top of that, each tab has its own section where data elements that are part of the same set of indicators are located as show in the following screenshot.
+The MPHD implementation at PSI uses 6 data sets, divided in tabs which are related to the health areas that the data elements belong to. Additionally, each tab has 'areas' that are used to group data elements that are part of the same indicators. An example can be seen on the screenshot below.
 
 ![Data Sets](https://user-images.githubusercontent.com/89592984/171062551-52f3f0d5-537a-415f-8d01-c78b094fb028.jpg)
+_The space surrounded by the black square is DHIS section, rendered as tabs. The space surrounded by the grey square is the 'form area'_
 
-The space surrounded by a black square are the tabs, while the space surrounded by the grey square is the section. To summary:
+## List of MPHD datasets
 
 |Data Set|Tabs|Sections|
 |-------|-------|-------|
@@ -21,35 +22,34 @@ The space surrounded by a black square are the tabs, while the space surrounded 
 
 # Features
 
-Special features were designed to improve the overall usability of these data sets. 
+To improve the overall usability of these data sets only relevant tabs and areas are shown to each country user. 
 
 ## Hide/Show
 
-We understand that not all data elements that are part of these data sets are required to be submitted by every country, thus, to only show what matters to each country a hide and show feature was designed. This hide and show feature utilizes a script included in the custom HTML form, plus a set of fake category options and categories to trigger the hide and show effect. 
+As not all data elements that are part of these data sets are required to be submitted by every country, custom code to only show the relevant indicators was developed. This hide and show feature utilizes a script included in the custom HTML form, plus a set of 'fake' category options and categories to store information about in what countries a given tab/ indicator (area) should be shown.
 
-### How it works
+### Hide / show - How it works
 
-With a combination of categories options, categories and script (which we included at the end of this article), it is possible to hide tabs or sections from a data sets. Please notice that we recommended download the metadata package included at the very end of this article and importing them to your DHIS2 instance. To learn about how to use the application in a real enviornment, please review this [Hide & Show](https://github.com/psi-org/mphd/wiki/Hide-Show-Feature-(Data-Sets)) article. 
+Custom tags are included on the custom form to define the different 'indicator areas'. This 'indicator areas' are also defined as 'fake categories' and we use DHIS2's OU assignment to activate those area on a per country basis. The custom script in each form reads this 'fake category' and based on the stored information areas are shown/ hidden. Further details is available on this [Hide & Show](https://github.com/psi-org/mphd/wiki/Hide-Show-Feature-(Data-Sets)) article. 
 
 ## Translations
 
-We understand that English is not the main language of some MPHD supported countries, however, we also understand DHIS2 limitations when it comes to multilingual. DHIS2 allows user to set up translations for certain items within a data element and data set, however, when it comes to custom data sets, it is not possible to translate most of the items inherently. To workaround this, we link a set of options sets (and their options) to each of the data sets. 
+DHIS2 allows user to set up translations for data element and category options, however, when a data set is custom, it is not possible to display such translations automatically. Furthermore, the data model provided will result in a repetitive use of long Data Element names. To workaround this, we link an option sets (and their options) to each of the data sets to store and manage translations. A custom script reads from it and display the content accordingly.
 
-### How it works
+### Translations - How it works
 
-By linking each term utilized in the HTML code used to create the custom forms, to an option from an option code, it is possible to use the inherent DHIS2 translation tools to translate each term. In the following image, there is a comparison between the HTML code and an option set, to give this a much richer context.
+By inserting 'term' labels in the custom dataset which are related to the option codes, we use a custom script to source the translation that we keep for each option. In the following set of images, you can see like a given option has been translated in DHIS2, and then that value is used when rendering the custom form in French.
 
 ![imagen1](https://user-images.githubusercontent.com/89592984/171081130-31797575-4744-435a-a28b-0af021e2c9f8.png)
-
-Image above, shows the term utilized for "MPHD - FP.RH.7 Number of facilities where MOMENTUM supported introduction/re-introduction of new FP methods" which reflects in the option set "MPHD - District Quarterly (Terms)" as follows:
+Image above shows the option utilized for "MPHD - FP.RH.7 Number of facilities where MOMENTUM supported introduction/re-introduction of new FP methods" which reflects in the option set "MPHD - District Quarterly (Terms)"
 
 ![imagen2](https://user-images.githubusercontent.com/89592984/171081765-3c8680d5-d720-412f-a18f-648b4be98b06.png)
 
-This term translation to French (which is the second language we have supported throughout this project) is done via the option set inheret ability to assign translation.
+This term translation to French is done via the option set build-in ability to assign translations.
 
 ![imagen3](https://user-images.githubusercontent.com/89592984/171082628-8ad9163b-4421-4f74-96c1-119d70f451d7.png)
 
-Which provides a final result, when changing the system/database language to French, of:
+Which is then used for the final rendering when the system/database language is set to French
 
 ![imagen4](https://user-images.githubusercontent.com/89592984/171083070-d45eb144-1ee4-48db-b7d7-8abb35803378.png)
 
