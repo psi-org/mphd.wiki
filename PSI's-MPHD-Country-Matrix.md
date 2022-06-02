@@ -5,7 +5,9 @@
 | Indonesia* | ?	    | ?		   | FYQ1+FYQ2 2022  | Jun 15th 2022    | pending
 | Malawi     | ?	    | ?		   | FYQ1+FYQ2 2022  | Jun 15th 2022    | pending
 | Mali	     | No	    | Dec-21	   | FYQ1+FYQ2 2022  | Jun 15th 2022    | pending
-| Nepal*     | No	    | Nov-21	   | FYQ1+FYQ2 2022  | Jun 15th 2022    | Sent Nov 12th 2021. Accepted on Nov 23th.
+| Nepal**     | No	    | Nov-21	   | FYQ1+FYQ2 2022  | Jun 15th 2022    | Sent Nov 12th 2021. Accepted on Nov 23th.
 | Niger	     | No	    | Dec-21	   | FYQ1+FYQ2 2022  | Jun 15th 2022    | pending
 | Uganda     | ?	    | Dec-21	   | FYQ1+FYQ2 2022  | Jun 15th 2022    | pending
 
+* Indonesia has not started data entry yet.
+** Nepal is reporting data in the unique MPHD PSI DHIS2 server with a combination of data import from their DHIS2 instance (Already mapped).
