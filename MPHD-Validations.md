@@ -47,4 +47,4 @@ It is often common that mistaken can occur at the time of data entry, either wit
 
 # Metadata
 
-To download the JSON file and load these validations, you can select this link.
+To download the JSON file and load these validations, you can select this [link](https://github.com/psi-org/mphd/blob/main/Metadata/Validations.json).
