@@ -78,5 +78,5 @@ Find below the list of indicators based on the Momentum M&E handbook. All the UI
 
 ## Metadata package
 
-You can download these indicators as a JSON file using the following link.
+You can download these indicators as a JSON file using the following [link](https://github.com/psi-org/mphd/blob/main/Metadata/Indicators.json).
 
