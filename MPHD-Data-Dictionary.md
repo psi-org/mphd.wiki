@@ -36,3 +36,4 @@ Please notice that if a data element is part of the two or more data sets from t
 
 # How to download
 
+To download this DHIS2 custom program, you can access the [MPHD Data Dictionary repository](https://github.com/psi-mis/mphd_data_dictionary).
