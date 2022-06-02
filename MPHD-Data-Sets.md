@@ -41,6 +41,7 @@ DHIS2 allows user to set up translations for data element and category options, 
 By inserting 'term' labels in the custom dataset which are related to the option codes, we use a custom script to source the translation that we keep for each option. In the following set of images, you can see like a given option has been translated in DHIS2, and then that value is used when rendering the custom form in French.
 
 ![imagen1](https://user-images.githubusercontent.com/89592984/171081130-31797575-4744-435a-a28b-0af021e2c9f8.png)
+
 Image above shows the option utilized for "MPHD - FP.RH.7 Number of facilities where MOMENTUM supported introduction/re-introduction of new FP methods" which reflects in the option set "MPHD - District Quarterly (Terms)"
 
 ![imagen2](https://user-images.githubusercontent.com/89592984/171081765-3c8680d5-d720-412f-a18f-648b4be98b06.png)
