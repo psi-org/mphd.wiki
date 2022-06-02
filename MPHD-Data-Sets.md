@@ -1,6 +1,6 @@
 # Introduction
 
-Using the metadata published by (Data Elements and corresponding Category Combinations) PSI created data sets at country, district and facility level, based on the standardised reporting level and the internal reporting frequency. For presentation purposes, PSI decided to customise the layouts, as well as to include a custom functionality to hide sections not applicable to each specific country. The custom datasets just use standard HTML, CSS and Javascript. 
+Using the metadata published by JSI/ Momentum (Data Elements and corresponding Category Combinations), PSI created data sets at country, district and facility level, based on internal reporting frequency. For presentation purposes, PSI decided to customise the layouts, as well as to include a custom functionality to hide sections not applicable to each specific country. The custom datasets just use standard HTML, CSS and Javascript. 
 
 ## Data Set structure
 
