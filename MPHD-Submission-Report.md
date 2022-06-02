@@ -33,4 +33,4 @@ To access this report, follow:
     <img src="https://github.com/psi-org/mphd/blob/main/MPHD%20Submission%20Report/A3.png"/>
 </span>
 
-To protect the MPHD Global and Country identities, both names are currently hidden, however, when the report is run, the name of the user should also appear. To download this report, you can utilize this link and submit a new form with this HTML form. 
+To protect the MPHD Global and Country identities, both names are currently hidden, however, when the report is run, the name of the user should also appear. To download this report, you can utilize this [link](https://github.com/psi-org/mphd/blob/main/MPHD%20Submission%20status%20Report.html) and submit a new form with this HTML form. 
