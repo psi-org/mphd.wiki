@@ -10,10 +10,7 @@ To access this report, follow:
 
 1. Go to your apps and select the "Reports" app. 
 
-<span style="clear: both;width: 100%;box-sizing: border-box;">
-    <!-- Your image -->
-    <img src="https://github.com/psi-org/mphd/blob/main/MPHD%20Submission%20Report/A1.png"/>
-</span>
+![image1](https://user-images.githubusercontent.com/89592984/171553370-d976dde7-e55f-439f-a6be-2b78a2e96411.png)
 
 2. Go to "Standard Report" and search for "MPHD submission status".
 
@@ -21,16 +18,10 @@ To access this report, follow:
 
 4. Select the reporting period, currently, this is hard coded for Six-monthly periods starting April. 
 
-<span style="clear: both;width: 100%;box-sizing: border-box;">
-    <!-- Your image -->
-    <img src="https://github.com/psi-org/mphd/blob/main/MPHD%20Submission%20Report/A2.png"/>
-</span>
+![image2](https://user-images.githubusercontent.com/89592984/171553400-bf4cf721-ccc1-4498-8c10-1ddc8bb57ddb.png)
 
 5. Select "Run". The report will generate showing all of the current data sets from the MPHD project, with their respective approval and acceptance status. If the cell is empty it means that the data set, during the reporting period, has not been accepted or approved. 
 
-<span style="clear: both;width: 100%;box-sizing: border-box;">
-    <!-- Your image -->
-    <img src="https://github.com/psi-org/mphd/blob/main/MPHD%20Submission%20Report/A3.png"/>
-</span>
+![image3](https://user-images.githubusercontent.com/89592984/171553440-6410af13-ee69-40d3-bb47-540c91b4dc17.png)
 
 To protect the MPHD Global and Country identities, both names are currently hidden, however, when the report is run, the name of the user should also appear. To download this report, you can utilize this [link](https://github.com/psi-org/mphd/blob/main/MPHD%20Submission%20status%20Report.html) and submit a new form with this HTML form. 
