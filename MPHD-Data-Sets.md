@@ -61,5 +61,5 @@ Please find below all the links that you will need to include custom data sets, 
 |Element Type|Name (Click name to download file)|
 |----------|----------|
 |Data Set|**[MPHD Facility Monthly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20Facility%20Monthly.html)**<br>**[MPHD Facility Six-Monthly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20Facility%20Six%20Monthly.html)**<br>**[MPHD District Quarterly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20District%20Quarterly.html)**<br>**[MPHD District Six-Monthly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20District%20Six%20Monthly.html)**<br>**[MPHD Country Quarterly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20Country%20Quarterly.html)**<br>**[MPHD Country/Global Quarterly](https://github.com/psi-org/mphd/blob/main/Data%20Sets%20HTML/MPHD%20Country%20Six%20Monthly.html)**|
-|Metadata|Category Options<br>Category<br>Option Sets|
-|Program|Assign Helper|
+|Metadata|[Category Options and Category](https://github.com/psi-org/mphd/blob/main/Metadata/Category%20Options%20and%20Category.json)<br>[Option Sets](https://github.com/psi-org/mphd/blob/main/Metadata/Option%20and%20Option%20Sets.json)|
+|Program|[Assign Helper](https://github.com/psi-mis/Assign-Helper)|
