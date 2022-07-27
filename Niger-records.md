@@ -9,6 +9,8 @@
 
 # Data Records
 
-|Contact Description|Date|Performed by|Assisted by (If applies)|Action Taken|Server|
+|Contact Description|Date|Performed by|Assisted by (If applies)|Action Taken (If applies)|Server|
 |-------|-------|-------|-------|-------|-------|
-|
+|Niger Data testing|July 25th, 2022|Juan Flamenco|-|-|Test USAID Momentum|
+|Niger Data submission to JSI|July 25th, 2022|Juan Flamenco|Momentum Data Team|Received confirmation plus asked for clarification|Test USAID Momentum|
+|Inquiry solved|July 26th, 2022|Juan Flamenco<br>Grace Jaworski|Momentum Data Team|Confirmed|-|
