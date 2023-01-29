@@ -27,6 +27,10 @@
 * [Nepal](https://github.com/psi-org/mphd/wiki/Nepal-Record)
 * [Uganda](https://github.com/psi-org/mphd/wiki/Uganda)
 * [Niger](https://github.com/psi-org/mphd/wiki/Niger-records)
+* [Indonesia](https://github.com/psi-org/mphd/wiki/Indonesia)
+* [Malawi](https://github.com/psi-org/mphd/wiki/Malawi)
+* [Pakistan](https://github.com/psi-org/mphd/wiki/Pakistan)
+* [Mozambique](https://github.com/psi-org/mphd/wiki/Mozambique)
 * [New Countries Checklist](https://github.com/psi-org/mphd/wiki/Checklist---New-Countries)
 
 # Tools and additional documentation
