@@ -7,9 +7,7 @@ PSI uses multiple data elements that do not have a corresponding metadata equiva
 
 ## Steps for PSI
 
-1. Data reported under FP.3 (Emergency contraception) or FP.4 (Injectable) must be sum into the "other" category, as these two contraceptive disaggregation do not exist on MKA's metadata definitions.
-
-2. PSI-only data elements should be removed:
+1.Remove the following data elements as they are not to be included in the data submission file:
 
 |Data Element|Data Set|UID|
 |--------|--------|--------|
@@ -18,6 +16,3 @@ PSI uses multiple data elements that do not have a corresponding metadata equiva
 |MPHD - PSI PWI 1.1 / X.Cut.6_PSI_Momentum Supervision support received during the period (y/n)|MPHD Facility Six Monthly|SINMQ7EXz0x|
 |MPHD - PSI PWI 2.5_PSI_MPHD-supported facilities/outlets  initiated or improved reporting into national HMIS (y/n)|MPHD Facility Six Monthly|iZfas7VFeNB|
 |MPHD - PSI PWI 2.6_PSI_Number of providers trained in high-quality service provision|MPHD Facility Six Monthly|dbkK38teXGw|
-
-
-3. Replace the Default Category Option combination "default" UID from "XfXL6fEveof" to "HllvX50cXC0". 
