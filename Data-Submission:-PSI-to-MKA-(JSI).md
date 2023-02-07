@@ -7,7 +7,7 @@ PSI uses multiple data elements that do not have a corresponding metadata equiva
 
 ## Steps for PSI
 
-1.Remove the following data elements as they are not to be included in the data submission file:
+1. Remove the following data elements as they are not to be included in the data submission file:
 
 |Data Element|Data Set|UID|
 |--------|--------|--------|
