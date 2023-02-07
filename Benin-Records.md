@@ -4,6 +4,8 @@
 |-------|-------|-------|-------|-------|-------|
 |Dec 9th, 2021|First Organisation Unit Submission to JSI|Juan Flamenco|Dec 9th|Send Organisation Unit from Benin to JSI|None|
 |Jan 11th, 2022|Organisation Unit confirmation request from JSI|Mario Lopez|Jan 11th|Confirmation of organisation unit tree|test.usaidmomentum|
+|Jan 9th, 2023|Organisation Unit Submission to JSI|Juan Flamenco|Jan 9th|Send Benin Organisation Unit from Benin to JSI, updated|none|
+|Jan 18th, 2023|Organisation Unit Submission to JSI|Juan Flamenco|Jan 18|Confirmation of new organisation unit|test.usaidmomentum|
 
 # Data Records
 
