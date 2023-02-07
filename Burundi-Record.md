@@ -2,8 +2,10 @@
 
 |Date received|Contact description|Assisted by|Date of action|Action taken|Server|
 |-------|-------|-------|-------|-------|-------|
-|Dec 14th, 2021|First Submission Attempt|Juan Flamenco<br>Mario Lopez|Test and Submit Burundi OU Tree|test.usaid|
-|Mar 11th, 2022|Organisation Unit Deployed at test.usaid server|Mario Lopez|Verify and acknowledge|test.usaid|
+|Dec 14th, 2021|First Submission Attempt|Juan Flamenco<br>Mario Lopez|Dec 14th|Test and Submit Burundi OU Tree|test.usaidmomentum|
+|Mar 11th, 2022|Organisation Unit Deployed at test.usaid server|Mario Lopez|Mar 11th|Verify and acknowledge|test.usaidmomentum|
+|Jan 9th, 2023|Organisation Unit Submission to JSI|Juan Flamenco|Jan 9th|Send Burundi Organisation Unit from Burundi to JSI, updated|none|
+|Jan 18th, 2023|Organisation Unit Submission to JSI|Juan Flamenco|Jan 18|Confirmation of new organisation unit|test.usaidmomentum|
 
 # Data Records
 
